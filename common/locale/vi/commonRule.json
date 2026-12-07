@@ -1,0 +1,46 @@
+{
+  "commonRules": {
+    "symbolPayoutHeading": "GIÁ TRỊ TRẢ THƯỞNG BIỂU TƯỢNG",
+    "aokHeading": "TẤT CẢ CÁC LOẠI",
+    "freeSpinsHeading": " VÒNG QUAY MIỄN PHÍ",
+    "paylineInfoHeading": "CÁC ĐƯỜNG CƯỢC & THÔNG TIN ĐƯỜNG CƯỢC",
+    "bonusGameHeading": "GÓI TRÒ CHƠI THƯỞNG",
+    "maxWinText": "CHIẾN THẮNG TỐI ĐA",
+    "tumbleFeatureText": "TÍNH NĂNG RƠI",
+    "bbMaxWinText": "MUA BONUS MAX WIN",
+    "multipleFeatureText": "TÍNH NĂNG ĐIỂM BỘI SỐ",
+    "anteBetHeading": "ANTE BET",
+    "gamerules1": "Máy slot 5 cuộn 3 hàng.",
+    "gamerules2": "25 đường cược, trả từ trái sang phải.",
+    "wildReplacesExceptScatter": "Wild sẽ thay thế cho tất cả các biểu tượng ngoại trừ Scatter.",
+    "scatterAwardsBonus": "3 hoặc nhiều biểu tượng scatter sẽ thưởng lựa chọn bonus.",
+    "cashAwardOrFreeSpins": "Người chơi có thể chọn tiền thưởng hoặc số lượng quay miễn phí.",
+    "addFreespins": "3 hoặc nhiều biểu tượng scatter trong Freespin sẽ thêm số quay miễn phí trên vào tổng số.",
+    "leftToRight": "Tất cả các biểu tượng trả từ trái sang phải trên các đường cược đã chọn. Chiến thắng từ quay miễn phí sẽ được cộng vào chiến thắng đường cược.",
+    "multipliedWins": "Tất cả các chiến thắng được nhân đôi với cược mỗi dòng khi thắng trên nhiều đường cược, tất cả chiến thắng sẽ được cộng vào tổng chiến thắng.",
+    "multipliedWins1": "Tất cả các chiến thắng được nhân đôi với cược mỗi dòng.",
+    "malfunction": "Lỗi hủy bỏ tất cả các ván chơi và trả thưởng.",
+    "rtp_text": " RTP lý thuyết của trò chơi này là",
+    "min": "0.25",
+    "max": "250",
+    "tableHistory": "BẢNG",
+    "slotHistory": "SLOT",
+    "additionInfo": "THÔNG TIN THÊM",
+    "additionData1": "Trò chơi sẽ tự động quay lại trạng thái ban đầu sau khi không hoạt động trong 24 giờ. Tiến trình và trạng thái của bất kỳ trò chơi thu thập nào, trò chơi miễn phí chưa hoàn thành và trò chơi tính năng chưa hoàn thành sẽ không còn được lưu giữ.",
+    "additionData2": "Lỗi hủy bỏ tất cả các trả thưởng và ván chơi.",
+    "additionData3": "Trong trường hợp có tranh chấp về kết quả trò chơi, tất cả các kết quả trò chơi được hiển thị trên trang lịch sử trò chơi là tuyệt đối và cuối cùng."
+  },
+  "gameButtonsRule": {
+    "spaceAndEnter": "NÚT SPACE và ENTER trên bàn phím có thể được sử dụng để bắt đầu và dừng quay.",
+    "changeBetValue": "NHẤP VÀO NÚT + HOẶC - để thay đổi giá trị cược.",
+    "settingMenu": "Nhấp vào menu cài đặt chứa cài đặt âm lượng và các cài đặt trò chơi khác.",
+    "openGameRules": "Mở trang thông tin để xem bảng trả thưởng và quy tắc trò chơi."
+  },
+  "headings": {
+    "gameSpecification": "THÔNG SỐ TRÒ CHƠI",
+    "howtoPlay": "CÁCH CHƠI:",
+    "minimumBet": "CƯỢC TỐI THIỂU: ",
+    "maximumBet": "CƯỢC TỐI ĐA: ",
+    "volatilityText": "ĐỘ BIẾN ĐỘNG"
+  }
+}

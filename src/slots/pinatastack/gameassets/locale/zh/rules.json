@@ -1,0 +1,57 @@
+{
+  "gamerules": {
+    "rtp": "97.00%。",
+    "lastdate": "2022 年 6 月 14 日",
+    "gamerules1": "Double Fortune: Mahjong 是一款拥有 2,000 种获胜方式的 5 转轴和 4 行老虎机（第 2、3 和 4 转轴各有一行额外符号）。",
+    "gamerules2": "所有中奖从最侧转轴开始，连续相邻转轴上支付。",
+
+    "wildsymbolText": "「百搭」符号",
+    "scattersymbolText": "「散布」符号",
+    "blackscattersymbolText": "「黑散布」符号",
+
+    "additionalText1": "每次旋转时，任意 3 个或更多横向或纵向相连的符号将构成获胜组合。",
+    "additionalText2": "获胜组合与赔付依据赔付表进行。",
+    "additionalText3": "每轮支付完成后，所有获胜符号将爆炸，上方符号会下落开启新一轮。",
+    "additionalText4": "每轮将统计新增的获胜组合，直到没有新的组合为止。",
+
+    "goldSymbolHeading": "「黄金」符号",
+    "goldSymbolText1": "在任意旋转中，第 2、3 或 4 转轴上的部分符号（不包含「百搭」和「散布」）可能会以金色出现。",
+    "goldSymbolText2": "每轮新符号下落后，上一轮中参与中奖的「黄金」符号将变为「百搭」符号。",
+
+    "blackScatterHeading": "「黑散布」符号",
+    "blackScatterText1": "由 3 个或更多「散布」或「黑散布」组成的组合中，只要包含至少 1 个「黑散布」，将按以下规则支付：",
+    "blackScatterText2": "1 个「黑散布」 + 其他任意「散布」符号共 3 个及以上，支付总投注的 50x。",
+    "blackScatterText3": "2 个「黑散布」 + 其他任意「散布」符号共 3 个及以上，支付总投注的 500x。",
+    "blackScatterText4": "3 个「黑散布」 + 任意「散布」符号共 3 个及以上，支付总投注的 5,000x。",
+    "blackScatterText5": "4 个「黑散布」 + 任意「散布」符号共 4 个及以上，支付总投注的 100,000x。",
+
+    "multiplierHeading": "乘数",
+    "multiplierText1": "在任意旋转中，所有中奖将乘以上方显示的乘数，第一轮从 x1 开始。",
+    "multiplierText2": "第一轮中奖后，第二轮乘数提升至 x2。",
+    "multiplierText3": "第二轮中奖后，第三轮乘数提升至 x3。",
+    "multiplierText4": "第三轮中奖后，第四轮及以后乘数提升至 x5。",
+
+    "maxwin_heading": "最高奖分",
+    "maxWinRule": "最高奖分：基础游戏和免费旋转中的最高奖分均为投注的 100,000x 投注。如果免费旋转回合总奖分达到 100,000x 投注，该回合立即结束，奖分发放，剩余免费旋转作废。",
+
+    "freespinHeading": "免费旋转功能",
+    "freespinText1": "任意位置出现 3 个「散布」符号将触发 10 次免费旋转。每多一个「散布」符号，免费旋转增加 2 次。免费旋转期间再次出现 3 个或以上「散布」符号 将再次触发免费旋转。",
+    "freespinText2": "免费旋转期间，第3个转轴上的所有符号（不包括「百搭」与「散布」）将显示为金色。",
+    "freespinText3": "转轴上方的乘数将提升至 x2、x4、x6 和 x10。",
+    "freespinText4": "满足相同条件可再次触发免费旋转。",
+    "freespinText5": "免费旋转期间不会出现「黑散布」符号。",
+    "freespinText6": "本轮使用特殊转轴。",
+
+    "gameRuleInfo1": "若获胜符号从最左转轴开始依次排列，即视为投注方式中奖。",
+    "gameRuleInfo2": "每个符号的中奖方式数量为从最左侧转轴起，每转相邻转轴中奖符号数量相乘。",
+    "gameRuleInfo3": "中将符号的奖分乘以中奖投注方式数量。",
+    "exampleInfo:": "本示例的总获胜：",
+    "gameRuleInfo4": "每轮结算后，所有中奖符号将爆炸，上方符号将下落进入新一轮。",
+
+    "betAmountCalText": "投注额 / 20 = 可投注分额"
+  },
+  "headings": {
+    "gameName": "Double Fortune: Mahjong",
+    "winUpto": "最高可赢 100,000x 投注"
+  }
+}

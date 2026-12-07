@@ -1,0 +1,21 @@
+{
+  "screen1": "ALL WINNING SYMBOLS INVOLVING A GOLD FRAMED SYMBOL ARE COLLECTED AS STARS. EVERY 5 STARS REWARD 1 RESPIN.",
+  "screen2": "MULTIPLIERS ARE COLLECTED FROM ANY GOLD FRAMED SYMBOL WITH A MULTIPLIER THAT IS INVOLVED IN A WIN DURING THE PREVIOUS CASCADE.",
+  "screen3": "3 OR MORE SCATTER SYMBOLS DURING ANY SPINS TRIGGER THE FREE SPINS FEATURE.",
+  "youwonText": "YOU'VE GOT",
+  "valueText": "x2, x4, x6 & x10",
+
+  "messageText1": "{{text1}} to {{text2}} may appear in Gold Frame symbols!",
+  "messageText2": "3 OR MORE @SC TRIGGERS 15 OR MORE FREE SPINS!",
+  "messageText3": "Win Up to 5,000x!",
+  "messageText4": "Get @WD with Gold Frame symbols!",
+  "messageText5": "Winning symbols involving the Golden Frame symbols are collected to fill the Respin Meter!",
+  "messageText6": "Every 5 collected symbols increase the respin value by +1",
+
+  "scatterSymbolText": "3 OR MORE SCATTERS TRIGGER FREE SPINS.",
+  "wildSymbolText": "SUBSTITUTES FOR ALL SYMBOLS EXCEPT SCATTER SYMBOLS.",
+  
+  "winGameText": "WIN",
+  "TotalWinText": "TOTAL WIN",
+  "bbDescription": "Enter Free spins instantly and win guaranteed big money"
+}

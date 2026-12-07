@@ -1,0 +1,57 @@
+{
+    "gamerules": {
+        "rtp": "97.00%.",
+        "lastdate": "14 Jun 2022",
+        "gamerules1": "Double Fortune: Mahjong ialah permainan slot 5-gulungan, 4-baris dengan 2,000 cara untuk menang (dengan baris tambahan untuk setiap gulungan 2, 3, dan 4).",
+        "gamerules2": "Semua kemenangan dibayar dari gulungan paling kiri ke kanan pada gulungan bersebelahan.",
+
+        "wildsymbolText": "Simbol Wild",
+        "scattersymbolText": "Simbol Scatter",
+        "blackscattersymbolText": "Simbol Black Scatter",
+
+        "additionalText1": "Pada setiap putaran, sebarang kombinasi 3 atau lebih simbol yang bersentuhan secara mendatar atau menegak akan menghasilkan kombinasi kemenangan.",
+        "additionalText2": "Kombinasi kemenangan dan pembayaran dibuat mengikut Jadual Pembayaran.",
+        "additionalText3": "Selepas pembayaran setiap pusingan dibuat, semua simbol kemenangan akan meletup membolehkan simbol di atasnya jatuh untuk pusingan baru.",
+        "additionalText4": "Kombinasi kemenangan tambahan akan dikira dalam setiap pusingan sehingga tiada lagi kombinasi kemenangan boleh dikira.",
+
+        "goldSymbolHeading": "Simbol Emas",
+        "goldSymbolText1": "Semasa sebarang putaran, beberapa simbol (kecuali simbol WILD dan simbol Scatter) pada gulungan 2, 3 dan/atau 4 mungkin muncul dalam warna emas.",
+        "goldSymbolText2": "Pada setiap pusingan baru selepas simbol baru jatuh, mana-mana simbol emas yang terlibat dalam kemenangan pada pusingan sebelumnya akan bertukar menjadi simbol WILD.",
+
+        "blackScatterHeading": "SIMBOL Black Scatter",
+        "blackScatterText1": "Kombinasi 3 atau lebih simbol Scatter atau Black Scatter, dengan sekurang-kurangnya 1 Black Scatter, membayar seperti berikut:",
+        "blackScatterText2": "1 Black Scatter dalam kombinasi 3 atau lebih simbol Scatter apa-apa jenis membayar 50x jumlah pertaruhan.",
+        "blackScatterText3": "2 Black Scatter dalam kombinasi 3 atau lebih simbol Scatter apa-apa jenis membayar 500x jumlah pertaruhan.",
+        "blackScatterText4": "3 Black Scatter dalam kombinasi 3 atau lebih simbol Scatter apa-apa jenis membayar 5,000x jumlah pertaruhan.",
+        "blackScatterText5": "4 Black Scatter dalam kombinasi 4 atau lebih simbol Scatter apa-apa jenis membayar 100,000x jumlah pertaruhan.",
+
+        "multiplierHeading": "Pengganda",
+        "multiplierText1": "Semasa sebarang putaran, semua kemenangan akan didarabkan dengan pengganda yang ditunjukkan di atas gulungan, bermula dengan x1 pada pusingan pertama.",
+        "multiplierText2": "Sebarang kemenangan pada pusingan pertama akan meningkatkan pengganda pusingan kedua kepada x2.",
+        "multiplierText3": "Sebarang kemenangan pada pusingan kedua akan meningkatkan pengganda pusingan ketiga kepada x3.",
+        "multiplierText4": "Sebarang kemenangan pada pusingan ketiga akan meningkatkan pengganda pusingan keempat (dan seterusnya) kepada x5.",
+        
+        "maxwin_heading": "MENANG MAKSIMUM",
+        "maxWinRule": "MENANG MAKSIMUM: Jumlah kemenangan maksimum dihadkan kepada 100,000x pertaruhan dalam permainan asas dan Putaran Percuma. Jika jumlah kemenangan dalam pusingan Putaran Percuma mencapai 100,000x pertaruhan, pusingan akan tamat serta-merta, kemenangan diberikan dan semua Putaran Percuma yang tinggal akan dibatalkan.",
+
+        "freespinHeading": "Ciri Putaran Percuma",
+        "freespinText1": "3 simbol Scatter muncul di mana-mana akan mengaktifkan Ciri Putaran Percuma dengan 10 Putaran Percuma. Setiap simbol Scatter tambahan akan mengaktifkan 2 lagi Putaran Percuma semasa ciri pengaktifan Putaran Percuma. Semasa Putaran Percuma, jika anda mendapat 3 atau lebih simbol Scatter, ciri Putaran Percuma akan diaktifkan semula.",
+        "freespinText2": "Semasa ciri Putaran Percuma, semua simbol (kecuali simbol Wild dan simbol Scatter) pada gulungan 3 akan muncul dalam warna emas.",
+        "freespinText3": "Pengganda di atas gulungan akan meningkat kepada x2, x4, x6, dan x10 masing-masing.",
+        "freespinText4": "Putaran percuma boleh diaktifkan semula dengan syarat yang sama.",
+        "freespinText5": "Simbol Black Scatter tidak muncul semasa pusingan Putaran Percuma.",
+        "freespinText6": "Gulungan khas digunakan semasa pusingan ini.",
+
+        "gameRuleInfo1": "Cara menang pertaruhan jika simbol kemenangan berturutan dari gulungan paling kiri ke kanan.",
+        "gameRuleInfo2": "Jumlah cara menang pertaruhan untuk setiap simbol dikira dengan mendarabkan bilangan simbol kemenangan bersebelahan pada setiap simbol dari gulungan paling kiri ke kanan.",
+        "gameRuleInfo3": "Pembayaran simbol kemenangan didarabkan dengan jumlah cara menang pertaruhan.",
+        "exampleInfo:": "Jumlah kemenangan dalam Contoh ini:",
+        "gameRuleInfo4": "Selepas pembayaran setiap pusingan dibuat, semua simbol kemenangan akan meletup membolehkan simbol di atasnya jatuh untuk pusingan baru.",
+        
+        "betAmountCalText": "Pertaruhan / 20 = Jumlah Pertaruhan Yang Mungkin"
+    },
+    "headings": {
+        "gameName": "Double Fortune: Mahjong",
+        "winUpto": "MENANG SEHINGGA 100,000x PERTARUHAN!"
+    }
+}

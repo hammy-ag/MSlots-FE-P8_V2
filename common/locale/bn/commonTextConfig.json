@@ -1,0 +1,65 @@
+{
+    "FontFaces" : {
+
+
+    },
+    "FontFiles" : {
+        "PrimaryFonts" : [
+
+        ],
+        "SecondaryFonts" : [
+
+        ]
+    },
+    "FontConfig" : {
+        "commonFontStyle" : {
+            "Desktop": {"fontFamily": "commonFont2", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50},
+            "Tablet": {"fontFamily": "commonFont2", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50},
+            "Mobile": {"fontFamily": "commonFont2", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50}
+        },
+        "commonFontStyle1" : {
+            "Desktop": {"fontFamily": "commonFont4", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50},
+            "Tablet": {"fontFamily": "commonFont4", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50},
+            "Mobile": {"fontFamily": "commonFont4", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50}
+        },
+        "buyBonusFontStyle" : {
+            "Desktop": {"fontFamily": "commonFont2", "fontSize": 20, "fill": "0xFFFFFF", "align": "center", "wordWrap": true, "wordWrapWidth": 80},
+            "Tablet": {"fontFamily": "commonFont2", "fontSize": 20, "fill": "0xFFFFFF", "align": "center", "wordWrap": true, "wordWrapWidth": 80},
+            "Mobile": {"fontFamily": "commonFont2", "fontSize": 20, "fill": "0xFFFFFF", "align": "center", "wordWrap": true, "wordWrapWidth": 80}
+        },
+        "AlertTextStyle" : {
+            "Mobile": {"fontFamily": "gameFont1","fontSize": 32, "fill": ["#ffffff"], "align": "center"},
+            "Tablet": {"fontFamily": "gameFont1","fontSize": 32, "fill": ["#ffffff"], "align": "center"}
+        },
+        "ChipValueText" : {
+            "Desktop": {"fontFamily": "gameFont1","fontSize": 30, "fill": ["#000000"], "align": "center"},
+            "Mobile": {"fontFamily": "gameFont1","fontSize": 50, "fill": ["#000000"], "align": "center"},
+            "Tablet": {"fontFamily": "gameFont1","fontSize": 30, "fill": ["#000000"], "align": "center"}
+        },
+        "giftFreeSpinStyle":{
+            "Desktop": {"fontFamily": "commonFont3", "fontSize": 50, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "stroke": "0x151C21", "strokeThickness": 31, "dropShadow": true, "dropShadowColor": "0xE88D06", "dropShadowDistance": 6, "dropShadowAlpha": 0.4,  "align": "center", "wordWrap": true, "wordWrapWidth": 1000, "lineHeight":130, "padding": 100 },
+            "Tablet": {"fontFamily": "commonFont3", "fontSize": 50, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "stroke": "0x151C21", "strokeThickness": 31, "dropShadow": true, "dropShadowColor": "0xE88D06", "dropShadowDistance": 6, "dropShadowAlpha": 0.4,  "align": "center", "wordWrap": true, "wordWrapWidth": 1000, "lineHeight":130, "padding": 100 },
+            "Mobile": {"fontFamily": "commonFont3", "fontSize": 50, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "stroke": "0x151C21", "strokeThickness": 31, "dropShadow": true, "dropShadowColor": "0xE88D06", "dropShadowDistance": 6, "dropShadowAlpha": 0.4,  "align": "center", "wordWrap": true, "wordWrapWidth": 1000, "lineHeight":130, "padding": 100 }
+        },
+        "giftFreeSpinStyle1":{
+            "Desktop": {"fontFamily": "commonFont3", "fontSize": 50, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "stroke": "0x151C21", "strokeThickness": 8, "dropShadow": true, "dropShadowColor": "0xE88D06", "dropShadowDistance": 3, "dropShadowAlpha": 0.3,  "align": "center", "wordWrap": true, "wordWrapWidth": 1000, "lineHeight":30 },
+            "Tablet": {"fontFamily": "commonFont3", "fontSize": 50, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "stroke": "0x151C21", "strokeThickness": 8, "dropShadow": true, "dropShadowColor": "0xE88D06", "dropShadowDistance": 3, "dropShadowAlpha": 0.3,  "align": "center", "wordWrap": true, "wordWrapWidth": 1000, "lineHeight":30 },
+            "Mobile": {"fontFamily": "commonFont3", "fontSize": 50, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "stroke": "0x151C21", "strokeThickness": 8, "dropShadow": true, "dropShadowColor": "0xE88D06", "dropShadowDistance": 3, "dropShadowAlpha": 0.3,  "align": "center", "wordWrap": true, "wordWrapWidth": 1000, "lineHeight":30 }
+        },
+        "commonFontStyleItalic":{
+            "Desktop": {"fontFamily": "commonFont3", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50},
+            "Tablet": {"fontFamily": "commonFont3", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50},
+            "Mobile": {"fontFamily": "commonFont3", "fontSize": 24, "fill": "0xFFFFFF", "padding": 50}
+        },
+        "commonHeadStyleItalic":{
+            "Desktop": {"fontFamily": "commonFont3", "fontSize": 24, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "padding": 50},
+            "Tablet": {"fontFamily": "commonFont3", "fontSize": 24, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "padding": 50},
+            "Mobile": {"fontFamily": "commonFont3", "fontSize": 24, "fill": ["0xE88D06", "0xEAC204", "0xF39003"], "padding": 50}
+        },
+        "promoFSSpinWinStyle":{
+            "Desktop": {"fontFamily": "commonFont2", "fontSize": 25, "fill": ["0xC59A00"], "stroke": "0xFFFFFF", "strokeThickness": 5, "align": "center" },
+            "Tablet": {"fontFamily": "commonFont2", "fontSize": 25, "fill": ["0xC59A00"], "stroke": "0xFFFFFF", "strokeThickness": 5, "align": "center" },
+            "Mobile": {"fontFamily": "commonFont2", "fontSize": 25, "fill": ["0xC59A00"], "stroke": "0xFFFFFF", "strokeThickness": 5, "align": "center" }
+        }
+    }
+}

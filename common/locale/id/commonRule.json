@@ -1,0 +1,46 @@
+{
+    "commonRules": {
+        "symbolPayoutHeading": "NILAI PEMBAYARAN SIMBOL",
+        "aokHeading": "SEMUA DARI JENIS YANG SAMA",
+        "freeSpinsHeading": "PUTARAN GRATIS",
+        "paylineInfoHeading": "INFORMASI GARIS PEMBAYARAN",
+        "bonusGameHeading": "PAKET GAME BONUS",
+        "maxWinText": "KEMENANGAN MAKSIMAL",
+        "bbMaxWinText": "BELI BONUS MAX WIN",
+        "anteBetHeading": "ANTE BET",
+        "tumbleFeatureText": "FITUR JATUH",
+        "multipleFeatureText": "FITUR PENGGANDA TETAP",
+        "gamerules1": "Slot 5 gulungan dan 3 baris.",
+        "gamerules2": "25 garis pembayaran, membayar dari kiri ke kanan.",
+        "wildReplacesExceptScatter": "Simbol Wild menggantikan semua simbol kecuali Scatter.",
+        "scatterAwardsBonus": "3 atau lebih Scatter memberikan fitur bonus pilihan.",
+        "cashAwardOrFreeSpins": "Pemain dapat memilih antara hadiah uang atau sejumlah putaran gratis.",
+        "addFreespins": "3 atau lebih Scatter dalam putaran gratis akan menambah jumlah putaran gratis ke total.",
+        "leftToRight": "Semua simbol membayar dari kiri ke kanan pada garis pembayaran yang dipilih. Kemenangan putaran gratis ditambahkan ke kemenangan garis pembayaran.",
+        "multipliedWins": "Semua kemenangan dikalikan dengan taruhan per baris. Jika menang di beberapa garis pembayaran, semua kemenangan dijumlahkan.",
+        "multipliedWins1": "Semua kemenangan dikalikan dengan taruhan per baris.",
+        "malfunction": "Kerusakan membatalkan semua permainan dan pembayaran.",
+        "rtp_text": "RTP teoretis dari permainan ini adalah",
+        "min": "0.25",
+        "max": "250",
+        "tableHistory": "MEJA",
+        "slotHistory": "SLOT",
+        "additionInfo": "INFORMASI TAMBAHAN",
+        "additionData1": "Permainan akan kembali ke kondisi awal jika tidak aktif selama 24 jam. Progres permainan seperti permainan koleksi, putaran gratis yang belum selesai, dan fitur lainnya tidak akan disimpan.",
+        "additionData2": "Kerusakan membatalkan semua pembayaran dan permainan.",
+        "additionData3": "Jika terjadi perselisihan hasil permainan, semua hasil di halaman riwayat permainan dianggap mutlak dan terakhir."
+    },
+    "gameButtonsRule": {
+        "spaceAndEnter": "Tombol SPACE dan ENTER pada papan ketik dapat digunakan untuk memulai dan menghentikan putaran.",
+        "changeBetValue": "KLIK tombol + atau - untuk mengubah nilai taruhan.",
+        "settingMenu": "Klik menu pengaturan untuk mengatur volume dan pengaturan lainnya.",
+        "openGameRules": "Buka halaman informasi untuk melihat tabel pembayaran dan aturan permainan."
+    },
+    "headings": {
+        "gameSpecification": "SPESIFIKASI PERMAINAN",
+        "howtoPlay": "CARA BERMAIN:",
+        "minimumBet": "TARUHAN MINIMAL: ",
+        "maximumBet": "TARUHAN MAKSIMAL: ",
+        "volatilityText": "Volatilitas"
+    }
+}

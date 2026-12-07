@@ -1,0 +1,152 @@
+import { IOSAlertComp } from '@brand/views/popups/IOSAlertComp';
+import { DontShowNextTimeComp } from '@brand/views/comps/DontShowNextTimeComp';
+import { CoreUIConfig } from '@brand/config/CoreUIConfig';
+import { CloseIOSAlertCommand } from '@core/commands/action/CloseIOSAlertCommand';
+
+export const IOS_ALERT_CONFIG = {
+  name: "iosAlertPopup",
+  type: "Comp",
+  class: IOSAlertComp,
+  Elements: [
+    { name: "popupbg", type: "Graphics", width: 1000, height: 600, color: 0x000000, alpha: 0.9 },
+    {
+      name: "iphone",
+      type: "Container",
+      Elements: [
+        { name: "guideRect", type: "Graphics", width: 1000, height: 1960, color: 0xff0000, alpha: 0 },
+        { name: "phonebg", type: "Sprite", image: "iphone", scale: 1.334 },
+        {
+          name: "topInstrText1",
+          type: "Text",
+          content: "topinstrTxt1",
+          fontSize: 67,
+          style: "commonFontStyle",
+          x: 618,
+          y: 7,
+          fontMLProps: { my: { fontWeight: "bold" } },
+        },
+        {
+          name: "topInstrText2",
+          type: "Text",
+          content: "topinstrTxt2",
+          fontSize: 68,
+          style: "commonFontStyle",
+          wordWrap: true,
+          wordWrapWidth: 1000,
+          x: 619,
+          y: 204,
+          align: "center",
+          fontMLProps: { my: { lineHeight: 120, fontWeight: "bold" } },
+        },
+        {
+          name: "phoneInstrText1",
+          type: "Text",
+          content: "phoneInstrTxt1",
+          fontSize: 54,
+          style: "commonFontStyle",
+          x: 200,
+          y: 693,
+          fontMLProps: { my: { fontWeight: "bold" } },
+        },
+        {
+          name: "phoneInstrText2",
+          type: "Text",
+          content: "phoneInstrTxt2",
+          fontSize: 65,
+          mFontSize: 60,
+          style: "commonFontStyle",
+          wordWrap: true,
+          wordWrapWidth: 800,
+          x: 183,
+          y: 1031,
+          align: "center",
+          fontMLProps: { my: { fontWeight: "bold" } },
+        },
+        {
+          name: "hideToolbar",
+          type: "Container",
+          scale: 1.334,
+          Elements: [
+            { name: "highlighter", type: "Sprite", image: "hidetoolbar_highlight" },
+            {
+              name: "toolbar",
+              type: "Text",
+              content: "toolbarTxt",
+              fontSize: 43,
+              style: "commonFontStyle",
+              x: 66,
+              y: 100,
+            },
+          ],
+        },
+        {
+          name: "phonebar",
+          type: "Container",
+          scale: 1.334,
+          Elements: [
+            { name: "bg", type: "Sprite", image: "phonebar" },
+            { name: "circle", type: "Sprite", image: "circle" },
+            { name: "aa", type: "Text", content: "aaTxt", fontSize: 25, style: "commonFontStyle", x: 60, y: 20 },
+          ],
+        },
+        { name: "maskmc", type: "Sprite", image: "maskmc", scale: 1.334 },
+        { name: "handIcon", type: "Sprite", image: "handIcon" },
+        { name: "frame", type: "Sprite", image: "frame", scale: 1.334 },
+      ],
+      layoutData: {
+        Desktop: { visible: false },
+        Portrait: { hAlign: "center", vAlign: "middle", visible: true },
+        Landscape: { visible: false },
+      },
+    },
+    {
+      name: "closeBtn",
+      type: "Button",
+      scale: 1,
+      action: { press: CloseIOSAlertCommand },
+      options: {
+        defaultView: 'closeBtn_up',
+        hoverView: 'closeBtn_over',
+        pressedView: 'closeBtn_down',
+        disabledView: 'closeBtn_down',
+        animations: CoreUIConfig.buttonStates,
+      },
+    },
+    {
+      name: "dontShowComp",
+      type: "Comp",
+      class: DontShowNextTimeComp,
+      Elements: [
+        {
+          name: "toggleBtn",
+          type: "ToggleButton",
+          options: {
+            defaultView: 'toggleOff',
+            hoverView: 'toggleOff',
+            pressedView: 'toggleOff',
+            disabledView: 'toggleOff',
+          },
+          selectedOptions: {
+            defaultView: 'toggleOn',
+            hoverView: 'toggleOn',
+            pressedView: 'toggleOn',
+          },
+        },
+        {
+          name: "titleText",
+          type: "Text",
+          content: "dontShowNextTime",
+          style: "commonFontStyle",
+          fontSize: 26,
+          mFontSize: 30,
+          anchor: { x: 0, y: 0.5 },
+        },
+      ],
+    },
+  ],
+  // layoutData: {
+  //   Desktop: { visible: false },
+  //   Portrait: { hAlign: "center", vAlign: "middle", visible: true },
+  //   Landscape: { visible: false },
+  // },
+};

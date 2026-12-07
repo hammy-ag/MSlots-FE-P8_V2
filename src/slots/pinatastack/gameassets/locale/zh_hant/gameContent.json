@@ -1,0 +1,18 @@
+{
+  "screen1": "所有包含金框符號的中獎符號都會被收集為星星。每收集 5 顆星星，即可獲得 1 次重轉機會。",
+  "screen2": "在上一輪連鎖反應中獎的帶乘數金框符號，其乘數將會被收集。",
+  "screen3": "任意旋轉中出現 3 個或以上「散佈」符號， 將觸發免費旋轉功能。",
+  "youwonText": "您獲得了",
+  "valueText": "×2、×4、×6 和 ×10",
+  "messageText1": "{{text1}} 至 {{text2}} 可能出現在金框符號中！",
+  "messageText2": "出現 3 個或以上 @SC 可觸發 15 次或以上免費旋轉！",
+  "messageText3": "最高可贏取 5,000×！",
+  "messageText4": "收集金框符號即可獲得 @WD！",
+  "messageText5": "包含金框符號的中獎將被收集以填充重轉計量條！",
+  "messageText6": "每收集 5 個符號，重轉數值增加 +1",
+  "winGameText": "贏得",
+  "TotalWinText": "總贏得",
+  "scatterSymbolText": "3 個或以上「散佈」 符號觸發免費旋轉。",
+  "wildSymbolText": "可代替除「散佈」 符號外的所有符號。",
+  "bbDescription": "立即進入免費旋轉並贏取高額獎分"
+}

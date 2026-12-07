@@ -1,0 +1,25 @@
+import { ActionCommand } from '@core/commands/core/ActionCommand';
+import { EventHandler } from '@core/pixiwrapper/EventHandlerService';
+import { SlotEvents } from '@core/events/SlotEvents';
+import { DeviceProxy } from '@core/models/DeviceConfigProxy';
+import { RequestFullscreenCommand } from './RequestFullscreenCommand';
+import { appModel } from '@core/models/services/AppModelService';
+
+class SplashStartCmd extends ActionCommand {
+  public execute(data: any = null) {
+    super.execute(data);
+    if (!appModel.isReplayLaunch) {
+      EventHandler.dispatchEvent(SlotEvents.SPLASH_START_CLICKED);
+    }
+    if(!appModel.isPromoFSAvailable){
+      EventHandler.dispatchEvent('START_MAINGAME_BG_MUSIC');
+    }
+    const isDesktop = DeviceProxy.config.isDesktop;
+
+    if (!isDesktop) {
+      RequestFullscreenCommand.execute();
+    }
+  }
+}
+
+export const SplashStartCommand = new SplashStartCmd();

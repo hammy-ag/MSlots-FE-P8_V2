@@ -1,0 +1,34 @@
+{
+  "splashText1": "아무 스핀 동안에도, 금색 심볼이 릴 2, 3 및/또는 4 에 나타날 수 있습니다. 모든 당첨은 릴 위에 표시된 배수로 곱해집니다.",
+  "splashText2": "어디서든 3 개의 스캐터 심볼이 나타나면 10 회의 무료 스핀 기능이 발동됩니다. 추가 스캐터 심볼마다 무료 스핀 기능 중 2 회의 무료 스핀이 더 주어집니다. 무료 스핀 동안 3 개 이상의 스캐터 심볼이 나오면 무료 스핀 기능이 다시 발동됩니다.",
+  "splashText3": "무료 스핀 기능 동안 배수는 x2, x4, x6, x10까지 증가합니다. 릴 3 의 모든 심볼(와일드와 스캐터 제외)은 금색으로 나타납니다.",
+
+  "youwonText": "당신이 얻은 것:",
+  "numberOfFS": "무료 스핀",
+  "doubleMultext": "모든 배수가 두 배가 됩니다",
+  "valueText": "x2, x4, x6 & x10",
+
+  "messageText1": "금색 심볼과 함께 와일드 심볼을 획득하세요",
+  "messageText2": "최대 2,000 가지 방법으로 승리하세요!",
+  "messageText3": "무료 스핀에서 배수가 두 배가 됩니다!",
+  "messageText4": "3 개 이상의 스캐터 심볼이 나오면 10회 이상의 무료 스핀이 발동됩니다!",
+  "messageText6": "1 개 더",
+  "messageText7": "무료 스핀을 얻으세요!",
+
+  "wildSymbolText": "스캐터 및 블랙 스캐터를 제외한 모든 심볼을 대체합니다.",
+  "scatterSymbolText": "3 개 이상의 스캐터 또는 블랙 스캐터가 무료 스핀을 발동합니다.",
+
+  "goldSymbolText1": "당첨 시 와일드로",
+  "goldSymbolText2": "변환됩니다",
+
+  "blackScatterSymbolText1": "3 개 이상",
+  "blackScatterSymbolText2": "스캐터",
+  "blackScatterSymbolText3": "포함:",
+  "blackScatterSymbolText4": "블랙 1 개 - 50X",
+  "blackScatterSymbolText5": "블랙 2 개 - 500X",
+  "blackScatterSymbolText6": "블랙 3 개 - 5,000X",
+  "blackScatterSymbolText7": "블랙 4 개 - 100,000X",
+
+  "winGameText": "승리",
+  "TotalWinText": "총 승리"
+}

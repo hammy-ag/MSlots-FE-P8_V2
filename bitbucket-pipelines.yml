@@ -1,0 +1,53 @@
+image: node:22-bullseye
+
+clone:
+  depth: 1
+
+definitions:
+  steps:
+    - step: &build-and-deploy
+        name: Clone assets, install, build & deploy
+        caches:
+          - node
+        deployment: production
+        script:
+          # Clone sibling assets repo
+          - cd .. && git clone --depth 1 https://x-token-auth:$ASSETS_REPO_ACCESS_TOKEN@bitbucket.org/$BITBUCKET_WORKSPACE/clgaming_games_assets.git -b main && cd $BITBUCKET_CLONE_DIR
+
+          # Update only the urls section in commonConfig.json (preserves gameConfig as-is)
+          - apt-get update && apt-get install -y jq
+          - |
+            jq --arg baseURL "$BASE_URL" \
+               --arg historyURL "$HISTORY_URL" \
+               --arg historyAPIURL "$HISTORY_API_URL" \
+               --arg externalHistoryAPIURL "$EXTERNAL_HISTORY_API_URL" \
+               '.urls = [{
+                  "name": ["localhost", "games.pixentech.com"],
+                  "config": {
+                    "baseURL": $baseURL,
+                    "socketURL": "",
+                    "historyURL": $historyURL,
+                    "historyAPIURL": $historyAPIURL,
+                    "externalHistoryAPIURL": $externalHistoryAPIURL
+                  }
+                }]' ../Microslots-FE-Assets/common/env/commonConfig.json > /tmp/commonConfig.json \
+            && mv /tmp/commonConfig.json ../Microslots-FE-Assets/common/env/commonConfig.json
+
+          # Install & build
+          - npm ci
+          - BUILD_OUTPUT_ROOT=../cl_slot_build CI=false npm run build
+
+          # Deploy
+          - apt-get update && apt-get install -y rsync
+          - rsync -avz ../cl_slot_build/ $SSH_USER@$SSH_HOST:/home/pixentech/demo/crash.live/
+
+pipelines:
+  # ---- Auto-trigger: push to main ----
+  branches:
+    main:
+      - step: *build-and-deploy
+
+  # ---- Manual trigger: deploy ----
+  custom:
+    deploy-games:
+      - step: *build-and-deploy

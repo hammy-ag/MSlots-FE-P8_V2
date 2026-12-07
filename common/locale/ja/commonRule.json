@@ -1,0 +1,46 @@
+{
+    "commonRules": {
+        "symbolPayoutHeading": "シンボル払い戻し値",
+        "aokHeading": "すべて同じシンボル",
+        "freeSpinsHeading": "フリースピン",
+        "paylineInfoHeading": "ペイラインおよびペイライン情報",
+        "bonusGameHeading": "ボーナスゲームパッケージ",
+        "maxWinText": "最大勝利",
+        "bbMaxWinText": "ボーナス購入最大勝利",
+        "anteBetHeading": "アンティベット",
+        "tumbleFeatureText": "タムブル機能",
+        "multipleFeatureText": "マルチプライヤースポット機能",
+        "gamerules1": "5リール3行のスロット",
+        "gamerules2": "25ペイライン、左から右へ支払われる",
+        "wildReplacesExceptScatter": "ワイルドはスキャッター以外のすべてのシンボルを置き換えます。",
+        "scatterAwardsBonus": "3つ以上のスキャッターでボーナス選択機能が付与されます。",
+        "cashAwardOrFreeSpins": "ユーザーは現金賞金またはフリースピンの選択ができます。",
+        "addFreespins": "フリースピン中に3つ以上のスキャッターが出現すると、追加のフリースピンが加算されます。",
+        "leftToRight": "選択したペイラインに沿って左から右へシンボルが支払われます。フリースピンの勝利はペイラインの勝利に加算されます。",
+        "multipliedWins": "複数のペイラインで勝利すると、すべての勝利が1ラインごとの賭け金で乗算され、すべての勝利は合計勝利に加算されます。",
+        "multipliedWins1": "すべての勝利は1ラインごとの賭け金で乗算されます。",
+        "malfunction": "不具合によりすべてのプレイと支払いが無効となります。",
+        "rtp_text": "このゲームの理論的RTPは",
+        "min": "0.25",
+        "max": "250",
+        "tableHistory": "テーブル",
+        "slotHistory": "スロット",
+        "additionInfo": "追加情報",
+        "additionData1": "ゲームは24時間の無操作後に自動的に初期状態に戻ります。進行中のコレクションゲーム、未完了のフリースピン、未完了の機能ゲームなどの進行状況やステータスは保持されません。",
+        "additionData2": "不具合によりすべての支払いとプレイが無効となります。",
+        "additionData3": "ゲーム結果に関する争いがあった場合、ゲーム履歴ページに表示されたすべてのゲーム結果が最終的かつ絶対的なものと見なされます。"
+    },
+    "gameButtonsRule": {
+        "spaceAndEnter": "キーボードのSPACEおよびENTERキーでスピンの開始と停止ができます。",
+        "changeBetValue": "賭け金を変更するには、+または-ボタンをクリックします。",
+        "settingMenu": "音量やその他のゲーム設定が含まれる設定メニューをクリックします。",
+        "openGameRules": "情報ページを開いて、ペイテーブルとゲームルールを確認します。"
+    },
+    "headings": {
+        "gameSpecification": "ゲーム仕様",
+        "howtoPlay": "プレイ方法:",
+        "minimumBet": "最小賭け金:",
+        "maximumBet": "最大賭け金:",
+        "volatilityText": "ボラティリティ"
+    }
+}

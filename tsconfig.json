@@ -1,0 +1,59 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {
+      "@game/*": [
+        "src/slots/pinatastack/*"
+      ],
+      "@assets/*": [
+        "../Microslots-FE-Assets/pinatastack/*"
+      ],
+      "@common/*": [
+        "../Microslots-FE-Assets/common/*"
+      ],
+      "@core/*": [
+        "src/corelib/*"
+      ],
+      "@brand/*": [
+        "src/brandlib/*"
+      ],
+      "@slots/*": [
+        "src/slots/*"
+      ],
+      "@types/*": [
+        "src/types/*"
+      ],
+      "@commonAssets/*": [
+        "commonAssets/*"
+      ],
+    },
+    "target": "ESNext",
+    "useDefineForClassFields": true,
+    "module": "ESNext",
+    "lib": [
+      "ESNext",
+      "DOM"
+    ],
+    "moduleResolution": "Node",
+    "strict": false,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "preserveSymlinks": true,
+    "noUnusedLocals": false,
+    "noUnusedParameters": false,
+    "noImplicitReturns": false,
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types"
+    ],
+    "skipLibCheck": true
+  },
+  "include": [
+    "src",
+    "../pixent_intelli_slot/src"
+, "src/slots/pinatastack/views/slot/.ts"  ],
+  "exclude": [
+    "node_modules/**"
+  ]
+}

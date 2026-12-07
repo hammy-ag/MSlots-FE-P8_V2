@@ -1,0 +1,64 @@
+{
+  "gamerules": {
+    "rtp": "97.00%.",
+    "lastdate": "14 June 2022",
+
+    "jwdSymbolText": "Big Wild Symbol",
+
+    "gameText": "Reel in massive wins with Golden Catch, Dive into this 5x3 video slot with 10 paylines, where only the Fisherman can collect and haul even more Coin symbols onto the reels.",
+
+    "gameRuleText1": "Wins are triggered when matching 2-3 symbols land on adjacent reels from left to right, starting from the first reel.",
+    "gameRuleText2": "Hit multiple paylines and at Every win count, adding up to your total payout for maximum excitement.",
+    "gameRuleText3": "The symbol payouts shown reflect exactly what you’ll earn for each combination at your current bet.  ",
+    "gameRuleText4": "Clicking on any symbol on the reel, displays pay table values information for the active bet. ",
+    "gameRuleText5": "All winning combinations are calculated and shown on the win ticker at the bottom of the screen before being added to your balance. ",
+    "gameRuleText6": "The total win from free spins in the history includes the entire win for the cycle.",
+    "gameRuleText7": "All amounts are shown as actual winnings in coins.",
+
+    "additionalText1": "During the game, all winning symbols will flip again. After the flip, new symbols will appear to replace the previous winning symbols and be re-evaluated for more wins. If there are no winning symbols after the re-evaluation, the current game-winning amount will be awarded to the player.",
+
+    "comboMultiplierHeading": "COMBO MULTIPLIER",
+    "comboMultiplierText1": "The Combo Multiplier in the base game has four levels: x1, x2, x3, and x5.",
+    "comboMultiplierText2": "All wins and payouts are multiplied by the current Combo Multiplier value.",
+    "comboMultiplierText3": "The multiplier starts at x1 with the first winning combination.",
+    "comboMultiplierText4": "After each winning combination is removed at x1, the multiplier increases to x2.",
+    "comboMultiplierText5": "Following another win at x2, the multiplier rises to x3. ",
+    "comboMultiplierText6": "If a win occurs at x3, the multiplier increases further to x5. ",
+    "comboMultiplierText7": "If no wins occur on a spin, the Combo Multiplier resets to x1 at the beginning of the next spin. ",
+
+    "multiplierHeading": "MULTIPLIER",
+    "multiplierText1": "The Combo Multiplier has 4 levels as x1, x2, x3, x5 in normal game",
+    "multiplierText2": "All wins and pays are multiplied by the Combo Multiplier",
+    "multiplierText3": "The Combo Multiplier starts from x1 for first elimination of wins and pays",
+    "multiplierText4": "The Combo Multiplier is increased to x2 after elimination of any wins and pays from multiplier level as x1.",
+    "multiplierText5": "The Combo Multiplier is increased to x3 after elimination of any wins and pays from multiplier level as x2.",
+    "multiplierText6": "The Combo Multiplier is increased to x5 after elimination of any wins and pays from multiplier level as x3.",
+    "multiplierText7": "The Combo Multiplier resets to x1 by no wins and pays of at the start the next spin.",
+
+    "maxwin_heading": "MAX WIN",
+    "maxWinRule1": "Winning is capped at {maxPayout} in both the base game and during Free Spins. If your total winnings from a Free Spins round hit this {maxPayout} threshold, then the max value is credited to main balance.",
+    "maxWinRuleV3": "Winning is capped at {maxPayout} in both the base game and during Free Spins. If your total winnings from a Free Spins round hit this {maxPayout} threshold, then the max value is credited to main balance.",
+    "maxWinRule2": "The prize is paid out, and any unused ACE Free Spins are forfeited.",
+
+    "freespinHeading": "FREE SPINS FEATURE",
+    "freespinText1": "Triggered by 3 or more scatters anywhere on the screen. Landing 3 scatters will give you 10 and whereas 4, 5 scatters activate 15 and 20 free spins respectively.",
+    "freespinText2": "During the Free Spins feature, each WILD symbol collects the values of all MONEY symbols on the screen.",
+    "freespinText3": "Every 4th WILD symbol collected retriggers the Free Spins feature, awarding 10 additional Free Spins. With each retrigger, the multiplier for collected MONEY symbols increases:",
+    "freespinText4": "1st retrigger: 2x multiplier",
+    "freespinText5": "2nd retrigger: 3x multiplier",    
+    "freespinText6": "3rd retrigger: 10x multiplier",
+    "freespinText7": "Retriggered spins are played after the current set of free spins is completed.",
+    "freespinText8": "The feature stops retriggering after the third retrigger.",
+    "freespinText9": "During Free Spins, the Fisherman supercharges the action by boosting the multiplier up to 10x or unleashing the Dynamite Feature, blasting random symbols into valuable Coin symbols.",
+    "freespinText10": "When a free spin ends with exactly one WILD symbol displayed, coin MONEY symbols can randomly appear across the reels. This feature operates with special reels in play.",
+
+    "moneySymbHeading":"MONEY SYMBOL",
+    "moneySymbText1":"The MONEY symbol lands with a random multiplier, ranging from 2x, 5x, 10x, 15x, 20x, 25x, 50x, all the way up to an epic 2000x your total bet.",
+    "moneySymbText2":"The coin symbols are loaded with cash values of their own. At Each spin, they reveal their own random MONEY values and during the FREE SPINS feature, you can reel in those rewards and claim the prizes.",
+    "paytableHeading": "PAYLINES & PAYLINE INFO",
+
+    "howtoplayText1":"From the Bet screen, tap the Action button (>) to navigate to an external screen where users can view all relevant details, such as free spins and base game results, bet status, and the start and end times of the bet.",
+
+    "betAmountCalText": "Bet / 20 = Possible Bet Amount"
+  }
+}

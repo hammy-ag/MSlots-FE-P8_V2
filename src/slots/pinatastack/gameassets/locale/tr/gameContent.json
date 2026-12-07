@@ -1,0 +1,18 @@
+{
+  "screen1": "ALTIN ÇERÇEVELİ BİR SEMBOLÜN DAHİL OLDUĞU TÜM KAZANAN SEMBOLLER YILDIZ OLARAK TOPLANIR. HER 5 YILDIZ 1 YENİDEN DÖNDÜRME ÖDÜLÜ VERİR.",
+  "screen2": "ÇARPANLAR, ÖNCEKİ CASCADE SIRASINDA BİR KAZANCA DAHİL OLAN ÇARPANLI ALTIN ÇERÇEVELİ HERHANGİ BİR SEMBOLDEN TOPLANIR.",
+  "screen3": "HERHANGİ BİR DÖNÜŞ SIRASINDA 3 VEYA DAHA FAZLA SCATTER SEMBOLÜ, ÜCRETSİZ DÖNÜŞLER ÖZELLİĞİNİ TETİKLER.",
+  "youwonText": "KAZANDINIZ",
+  "valueText": "×2, ×4, ×6 & ×10",
+  "messageText1": "{{text1}} ile {{text2}} arasındaki semboller Altın Çerçeveli sembollerde görünebilir!",
+  "messageText2": "3 VEYA DAHA FAZLA @SC, 15 VEYA DAHA FAZLA ÜCRETSİZ ÇEVİRİYİ TETİKLER!",
+  "messageText3": "5.000×'E KADAR KAZAN!",
+  "messageText4": "ALTIN ÇERÇEVE SEMBOLLERİ İLE @WD KAZAN!",
+  "messageText5": "ALTIN ÇERÇEVE SEMBOLLERİNİ İÇEREN KAZANÇ SEMBOLLERİ, RESPIN GÖSTERGESİNİ DOLDURMAK İÇİN TOPLANIR!",
+  "messageText6": "TOPLANAN HER 5 SEMBOL, RESPIN DEĞERİNİ +1 ARTIRIR",
+  "winGameText": "KAZANDINIZ",
+  "scatterSymbolText": "3 VEYA DAHA FAZLA SCATTER SEMBOLÜ ÜCRETSİZ DÖNDÜRMELERİ TETİKLER.",
+  "wildSymbolText": "SCATTER SEMBOLLERİ HARİÇ TÜM SEMBOLLERİN YERİNE GEÇER.",
+  "TotalWinText": "TOPLAM KAZANÇ",
+  "bbDescription": "ÜCRETSİZ ÇEVİRİLERE ANINDA GİRİN VE GARANTİ BÜYÜK ÖDÜLLER KAZANIN"
+}

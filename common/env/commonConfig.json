@@ -1,0 +1,26 @@
+{
+  "gameConfig": {
+    "coreVersion": "0.17",
+    "initURL": "init",
+    "spinURL": "spin",
+    "bonusURL": "feature",
+    "isConsoleActive": false,
+    "printBrand": true,
+    "coinCashModeAvailable": true,
+    "coinCashModeToStart": 1,
+    "currencyConfig": {
+      "IDR": {
+        "value": 10000,
+        "lang": "ID"
+      },
+      "VND": {
+        "value": 10000,
+        "lang": "EN"
+      },
+      "MMK": {
+        "value": 10000,
+        "lang": "EN"
+      }
+    }
+  }
+}

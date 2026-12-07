@@ -1,0 +1,46 @@
+{
+    "commonRules": {
+        "symbolPayoutHeading": "NILAI PEMBAYARAN SIMBOL",
+        "aokHeading": "SEMUA JENIS YANG SAMA",
+        "freeSpinsHeading": "PUTARAN PERCUMA",
+        "paylineInfoHeading": "BARIS BAYARAN & INFO BARIS BAYARAN",
+        "bonusGameHeading": "PAKEJ PERMAINAN BONUS",
+        "maxWinText": "KEMENANGAN MAKSIMUM",
+        "bbMaxWinText": "PEMBELIAN BONUS KEMENANGAN MAKSIMUM",
+        "anteBetHeading": "PERTARUHAN ANTE",
+        "tumbleFeatureText": "CIRI JATUH",
+        "multipleFeatureText": "CIRI PENGANDA TETAP",
+        "gamerules1": "5 gulungan 3 baris slot.",
+        "gamerules2": "25 baris bayaran, membayar dari kiri ke kanan",
+        "wildReplacesExceptScatter": "Simbol Wild menggantikan semua simbol kecuali Scatter.",
+        "scatterAwardsBonus": "3 atau lebih simbol scatter memberikan ciri pilihan bonus.",
+        "cashAwardOrFreeSpins": "Pengguna boleh memilih sama ada anugerah wang tunai atau x bilangan putaran percuma.",
+        "addFreespins": "3 atau lebih simbol scatter di dalam Putaran Percuma akan menambah bilangan putaran percuma ke atas jumlah keseluruhan.",
+        "leftToRight": "Semua simbol membayar dari kiri ke kanan pada baris bayaran yang dipilih. Kemenangan putaran percuma ditambah ke kemenangan baris bayaran.",
+        "multipliedWins": "Semua kemenangan didarabkan dengan pertaruhan setiap barisan apabila menang pada pelbagai baris bayaran, semua kemenangan ditambah kepada jumlah kemenangan.",
+        "multipliedWins1": "Semua kemenangan didarabkan dengan pertaruhan setiap barisan.",
+        "malfunction": "Kerusakan Membatalkan semua permainan dan pembayaran.",
+        "rtp_text": " RTP teoritikal permainan ini adalah",
+        "min": "0.25",
+        "max": "250",
+        "tableHistory": "MEJA",
+        "slotHistory": "SLOT",
+        "additionInfo": "Maklumat Tambahan",
+        "additionData1": "Permainan akan kembali ke keadaan asalnya secara automatik selepas tidak digunakan selama 24 jam. Kemajuan dan status sebarang permainan koleksi, permainan percuma yang belum selesai, dan permainan ciri yang belum selesai tidak lagi akan disimpan.",
+        "additionData2": "Kerosakan membatalkan semua pembayaran dan permainan.",
+        "additionData3": "Sekiranya berlaku pertikaian mengenai keputusan permainan, semua keputusan permainan yang ditunjukkan di halaman sejarah permainan adalah muktamad."
+    },
+    "gameButtonsRule": {
+        "spaceAndEnter": "Butang SPACE dan ENTER pada papan kekunci boleh digunakan untuk memulakan dan menghentikan putaran.",
+        "changeBetValue": "KLIK butang + ATAU - untuk menukar nilai pertaruhan.",
+        "settingMenu": "Klik pada menu tetapan yang mengandungi tetapan untuk volume dan tetapan permainan lain.",
+        "openGameRules": "Buka halaman maklumat untuk melihat jadual pembayaran dan peraturan permainan."
+    },
+    "headings": {
+        "gameSpecification": "SPESIFIKASI PERMAINAN",
+        "howtoPlay": "CARA BERMAIN:",
+        "minimumBet": "PERTARUHAN MINIMUM: ",
+        "maximumBet": "PERTARUHAN MAKSIMUM: ",
+        "volatilityText": "Volatiliti"
+    }
+}

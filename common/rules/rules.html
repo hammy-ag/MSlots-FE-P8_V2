@@ -1,0 +1,30 @@
+<!-- Game-info iframe panel fragment — injected into #gameRulesPanel by SlotRuleLoader.ts -->
+<header id="rulesHeader">
+  <div class="buttonHeading">
+    <img id="rightSwitch" height="50%" src="assets/panel/images/rightSwitch.png" alt="" style="display: none" />
+    <div class="ruleType">
+      <span id="switchToPaytable" data-common="paytableButtonHeading" class="common-content ruleType"></span>
+      <span id="switchToRules" data-common="rulesButtonHeading" class="common-content ruleType" style="display: none"></span>
+    </div>
+    <img id="leftSwitch" height="50%" src="assets/panel/images/leftSwitch.png" alt="" />
+  </div>
+  <div class="heading">
+    <span id="rules-heading" data-common="rulesHeading" class="common-content"></span>
+  </div>
+  <div class="close" id="close_btn">
+    <img height="50%" src="assets/panel/images/rulesCloseBtn.png" alt="✕" />
+  </div>
+</header>
+<div class="lower" id="lower">
+  <div id="modalOverlayRules" class="modal-overlay-rules">
+    <div class="modalRulesContent">
+      <div id="rules-loader"></div>
+      <iframe id="gameRulesIFrame"></iframe>
+    </div>
+  </div>
+</div>
+
+<div style="pointer-events: none" class="game_version">
+  <span data-common="gameVersion" class="common-content">Game Version</span>:
+  <span id="gameVersion-value"></span>
+</div>

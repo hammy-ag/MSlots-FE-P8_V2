@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-touch-fullscreen" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, viewport-fit=cover" />
+    <title>Game</title>
+    <link rel="stylesheet" href="assets/panel/css/common.css" />
+    <link rel="stylesheet" href="assets/broadcast/broadcast.css" />
+  </head>
+
+  <body bgcolor="black">
+    <script src="assets/scripts/NoSleep.min.js"></script>
+    <script type="module" src="/src/main.ts"></script>
+    <div id="gameStage"></div>
+    <div id="preload">
+      <div id="preload-logo">
+        <img src="../assets/common/images/loading_lightning.gif" class="preloadercenter" />
+      </div>
+    </div>
+    <div id="gameRulesPanel" isMobile="false"></div>
+    <div id="historyPanel" isMobile="false" isLand="true"></div>
+    <div id="replayPanel" isMobile="false" isLand="true"></div>
+    <div id="broadcastPanel"></div>
+    <!-- <script type="text/javascript" src="common/panel/devUtils/devUtilities.ts"></script> -->
+  </body>
+</html>

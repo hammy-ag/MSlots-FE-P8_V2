@@ -1,0 +1,178 @@
+<html>
+  <head>
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"
+    />
+  </head>
+
+  <main id="replayMain">
+    <header id="replayHeader">
+      <div class="r-balance">
+        <span class="common-rules" data-common="balanceCaps"></span
+        ><span> : </span>
+        <span id="r-userBalance"></span>
+      </div>
+      <div class="rHeadingText">
+        <span data-common="replayTxt" class="common-rules"></span>
+      </div>
+      <!-- <div class="ToggleDiv" id="toggleBtn">
+            <p data-common="tableHistory" class="common-rules"></p>
+            <img src="../common/images/Toggle.png" alt="">
+        </div> -->
+      <div class="r-close" id="r-close_btn">
+        <img height="50%" src="../common/images/rulesCloseBtn.png" alt="" />
+      </div>
+    </header>
+    <section id="r-detailsMainContainer">
+      <!-- <section id="r-detailsSelectorBtns_Container" prevtype="none">
+        <div
+          class="r-detailsSelectorBtn common-rules"
+          data-type="lwr"
+          data-common="latestWinsTxt"
+          div
+          onclick="fetchReplayData(event,'lwr','null','7b2d3dc28f44a4269960acc53bcd2d6d','1')"
+        ></div>
+        <div
+          class="r-detailsSelectorBtn"
+          data-type="bwr"
+          onclick="fetchReplayData(event,'bwr','null','c382f8c6dbe20b9372aafa63a012e12d','1')"
+        >
+          <span
+            ><span class="common-rules" data-common="biggestWins"></span><br
+          /></span>
+        </div>
+        <div
+          class="r-detailsSelectorBtn"
+          data-type="rh"
+          onclick="fetchReplayData(event,'rh','null','25d70db3526b156477a8e1cb71a94422','1')"
+        >
+          <span
+            ><span class="common-rules" data-common="historyText"></span><br
+          /></span>
+        </div>
+      </section> -->
+      <section
+        id="r-detailsSelectorBtns_Container"
+        prevtype="none"
+        style="display: none"
+      >
+        <div
+          class="r-detailsSelectorBtn"
+          data-type="lwr"
+          style="display: none"
+        ></div>
+      </section>
+
+      <!-- History Dropdown (JS moves this to header in landscape, below balance in portrait) -->
+      <div id="r-history-dropdown-wrapper">
+        <div
+          class="r-history-dropdown-btn"
+          id="r-dropdown-btn"
+          onclick="toggleReplayDropdown()"
+        >
+          <div id="r-dropdown-selected">
+            <span data-common="latestWinsTxt" class="common-rules"></span>
+          </div>
+          <img
+            class="r-arrow-down-icon"
+            src="../common/images/arrow-down.png"
+            alt=""
+          />
+        </div>
+        <div class="r-dropdown-menu" id="r-dropdown-menu">
+          <div
+            class="r-dropdown-item active"
+            data-type="lwr"
+            onclick="selectReplayDropdownItem(this)"
+          >
+            <span class="common-rules" data-common="latestWinsTxt"></span>
+          </div>
+          <div
+            class="r-dropdown-item"
+            data-type="bwr"
+            onclick="selectReplayDropdownItem(this)"
+          >
+            <span class="common-rules" data-common="biggestWins"></span>
+          </div>
+          <div
+            class="r-dropdown-item"
+            data-type="rh"
+            onclick="selectReplayDropdownItem(this)"
+          >
+            <span class="common-rules" data-common="historyText"></span>
+          </div>
+        </div>
+      </div>
+
+      <section id="r-replayTables_Wrapper">
+        <!-- Hidden template for replay icons -->
+        <div id="r-replay-template" style="display: none">
+          <img
+            src="../common/images/link-share.png"
+            alt="Share"
+            class="r-replay-icon"
+            data-action="share"
+          />
+          <img
+            src="../common/images/replay.png"
+            alt="Replay"
+            class="r-replay-icon"
+            data-action="replay"
+          />
+        </div>
+
+        <div id="r-spinner-Wrapper">
+          <div
+            class="spinner-border text-light"
+            role="status"
+            id="loading-rules"
+          >
+            <span class="sr-only">Loading...</span>
+          </div>
+        </div>
+        <div id="r-historyTable_Container">
+          <div class="r-tableTitle common-rules" data-common="date"></div>
+          <div
+            class="text-center r-tableTitle common-rules"
+            data-common="mutliplierText"
+          ></div>
+          <div
+            class="text-center r-tableTitle common-rules"
+            data-common="win"
+          ></div>
+          <div
+            class="text-center r-tableTitle common-rules"
+            data-common="replayTxt"
+          ></div>
+          <div class="r-detailIcon r-tableTitle"></div>
+          <!-- <div class="">
+                    <div>Dolphin Reef 2</div>
+                    <div>2023-09-18</div>
+                    <div>19:01:50 GMT+8</div>
+                </div>
+                <div class="text-center">RM 0.40</div>
+                <div class="text-center">RM 4.00 (Bonus)</div>
+                <div class="text-center">713477369845</div>
+                <div class="r-detailIcon">
+                    <img width="100%" src="gameassets/1.04/images/histDetailIcon.png">
+                </div> -->
+        </div>
+      </section>
+    </section>
+    <footer class="replayFooterDesc">
+      <p class="common-rules" data-common="replayFooterDescText"></p>
+    </footer>
+
+    <div id="replayModalOverlay" class="modal-overlay">
+      <div id="r-loader" class="center"></div>
+      <div class="modalContent">
+        <div class="modalContentHeader">
+          <button class="close-btn" id="closeReplayModalBtn">
+            <img src="../common/images/blackCloseBtn.png" alt="close_btn" />
+          </button>
+        </div>
+      </div>
+    </div>
+  </main>
+</html>

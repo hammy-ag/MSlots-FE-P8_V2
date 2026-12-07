@@ -1,0 +1,459 @@
+{
+    "gameId": "wildwest",
+    "playerId": "3960936",
+    "closed": true,
+    "playerInfo": {
+        "balance": 44.49,
+        "platformTransactionId": "6a3a8d66ac147e2f7612a1da",
+        "endTime": 1782222254857,
+        "data": [],
+        "promoSpinInfo": {
+            "_id": "6a3a88fb081d572e7c55225d",
+            "operatorGameId": "69c4dd3de370ce243760e0f3",
+            "gameAlias": "wildwest",
+            "betAmount": 0.2,
+            "playCount": 10,
+            "remainingPlayCount": 0,
+            "endTime": "2026-06-23T17:29:59.999Z",
+            "betType": "bet",
+            "multiplier": 1,
+            "totalWin": 18.2,
+            "id": "6a3a88fb081d572e7c55225d",
+            "currencyCode": "MYR",
+            "worthValue": 2,
+            "bbBetAmount": 0,
+            "winAmount": 18.2
+        }
+    },
+    "betType": "pfs",
+    "result": {
+        "cascadeData": [
+            {
+                "reelView": [
+                    [
+                        "SC_1",
+                        "L4_1",
+                        "L1_1",
+                        "H2_1"
+                    ],
+                    [
+                        "L1_3",
+                        "H4_2"
+                    ],
+                    [
+                        "L1_2",
+                        "L5_2",
+                        "H4_1"
+                    ],
+                    [
+                        "L3_3",
+                        "L4_2_G"
+                    ],
+                    [
+                        "L2_1",
+                        "L4_1",
+                        "H1_1",
+                        "H1_1"
+                    ]
+                ],
+                "symbolDrop": [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0
+                ],
+                "scatterCount": 1,
+                "blustSymbols": [
+                    {
+                        "symbol": "L1",
+                        "paylines": 1,
+                        "noOfWays": 1,
+                        "symbolPay": 0.03,
+                        "connectingColumns": 3,
+                        "position": [
+                            [
+                                0,
+                                2
+                            ],
+                            [
+                                1,
+                                0
+                            ],
+                            [
+                                2,
+                                0
+                            ]
+                        ],
+                        "winAmount": 0.03
+                    }
+                ],
+                "willConvertToWildPositions": [],
+                "spinWin": 0.03,
+                "scatterPositions": [
+                    0
+                ]
+            },
+            {
+                "reelView": [
+                    [
+                        "L4_1",
+                        "SC_1",
+                        "L4_1",
+                        "H2_1"
+                    ],
+                    [
+                        "H2_1",
+                        "L3_1",
+                        "H2_1_G",
+                        "H4_2"
+                    ],
+                    [
+                        "L3_1",
+                        "H2_1",
+                        "L5_2",
+                        "H4_1"
+                    ],
+                    [
+                        "L3_3",
+                        "L4_2_G"
+                    ],
+                    [
+                        "L2_1",
+                        "L4_1",
+                        "H1_1",
+                        "H1_1"
+                    ]
+                ],
+                "convertedWildPositions": [],
+                "symbolDrop": [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0
+                ],
+                "scatterCount": 1,
+                "blustSymbols": [
+                    {
+                        "symbol": "H2",
+                        "paylines": 2,
+                        "noOfWays": 2,
+                        "symbolPay": 0.16,
+                        "connectingColumns": 3,
+                        "position": [
+                            [
+                                0,
+                                3
+                            ],
+                            [
+                                1,
+                                0
+                            ],
+                            [
+                                1,
+                                2
+                            ],
+                            [
+                                2,
+                                1
+                            ]
+                        ],
+                        "winAmount": 0.32
+                    }
+                ],
+                "willConvertToWildPositions": [
+                    {
+                        "symbol": "H2_1_G",
+                        "positions": [
+                            1,
+                            2
+                        ],
+                        "wildType": "WD"
+                    }
+                ],
+                "spinWin": 0.32,
+                "scatterPositions": [
+                    5
+                ]
+            },
+            {
+                "reelView": [
+                    [
+                        "L5_1",
+                        "L4_1",
+                        "SC_1",
+                        "L4_1"
+                    ],
+                    [
+                        "H2_1",
+                        "L3_1",
+                        "WD_1",
+                        "H4_2"
+                    ],
+                    [
+                        "L3_1",
+                        "L3_1",
+                        "L5_2",
+                        "H4_1"
+                    ],
+                    [
+                        "L3_3",
+                        "L4_2_G"
+                    ],
+                    [
+                        "L2_1",
+                        "L4_1",
+                        "H1_1",
+                        "H1_1"
+                    ]
+                ],
+                "convertedWildPositions": [
+                    {
+                        "position": [
+                            1,
+                            2
+                        ],
+                        "prevSymbol": "H2"
+                    }
+                ],
+                "symbolDrop": [
+                    1,
+                    1,
+                    1,
+                    0,
+                    0
+                ],
+                "scatterCount": 1,
+                "blustSymbols": [
+                    {
+                        "symbol": "L5",
+                        "paylines": 1,
+                        "noOfWays": 1,
+                        "symbolPay": 0.04,
+                        "connectingColumns": 3,
+                        "position": [
+                            [
+                                0,
+                                0
+                            ],
+                            [
+                                1,
+                                2
+                            ],
+                            [
+                                2,
+                                2
+                            ]
+                        ],
+                        "winAmount": 0.04
+                    }
+                ],
+                "willConvertToWildPositions": [],
+                "spinWin": 0.04,
+                "scatterPositions": [
+                    10
+                ]
+            },
+            {
+                "reelView": [
+                    [
+                        "L5_1",
+                        "L4_1",
+                        "SC_1",
+                        "L4_1"
+                    ],
+                    [
+                        "SC_1",
+                        "H2_1",
+                        "L3_1",
+                        "H4_2"
+                    ],
+                    [
+                        "SC_1",
+                        "H1_1",
+                        "L3_1",
+                        "L3_1",
+                        "H4_1"
+                    ],
+                    [
+                        "L3_3",
+                        "L4_2_G"
+                    ],
+                    [
+                        "L2_1",
+                        "L4_1",
+                        "H1_1",
+                        "H1_1"
+                    ]
+                ],
+                "convertedWildPositions": [],
+                "symbolDrop": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "scatterCount": 3,
+                "blustSymbols": [],
+                "willConvertToWildPositions": [],
+                "spinWin": 0,
+                "scatterPositions": [
+                    10,
+                    1,
+                    2
+                ]
+            }
+        ],
+        "bet": "0.2",
+        "totalWin": 18.15,
+        "baseWin": 0.39,
+        "nextFeature": null,
+        "pendingFeature": 0,
+        "featureResults": [
+            {
+                "featureType": "freespins",
+                "featureTriggerPositions": [
+                    10,
+                    1,
+                    2
+                ],
+                "spinResults": [
+                    {
+                        "cascadeData": [
+                            {
+                                "reelView": [
+                                    [
+                                        "L3_1",
+                                        "L5_1",
+                                        "SC_1",
+                                        "L3_1"
+                                    ],
+                                    [
+                                        "L5_2",
+                                        "L2_1",
+                                        "L3_1",
+                                        "H1_1"
+                                    ],
+                                    [
+                                        "H1_1_G",
+                                        "H3_2_G",
+                                        "L4_1_G",
+                                        "H1_1_G"
+                                    ],
+                                    [
+                                        "L3_1",
+                                        "L4_2",
+                                        "H3_2"
+                                    ],
+                                    [
+                                        "L2_1",
+                                        "L1_1",
+                                        "H2_1",
+                                        "L5_1"
+                                    ]
+                                ],
+                                "symbolDrop": [
+                                    0,
+                                    0,
+                                    0,
+                                    0,
+                                    0
+                                ],
+                                "scatterCount": 1,
+                                "blustSymbols": [],
+                                "willConvertToWildPositions": [],
+                                "spinWin": 0,
+                                "scatterPositions": [
+                                    10
+                                ]
+                            }
+                        ],
+                        "totalWin": 0,
+                        "currentCount": 10,
+                        "highestExposure": 0
+                    }
+                ],
+                "totalWin": 17.76,
+                "currentCount": 10,
+                "retrigger": false,
+                "retriggerCount": 0,
+                "totalCount": 10,
+                "closed": true,
+                "isAborted": true,
+                "currentWin": 0
+            }
+        ],
+        "winMultiplierPosition": 0,
+        "winMultiplier": 1,
+        "active": false,
+        "highestExposure": 1.95,
+        "winning_places": [],
+        "symbols": [
+            {
+                "reelView": [
+                    [
+                        "L1_1",
+                        "L5_1",
+                        "L5_1",
+                        "L4_1"
+                    ],
+                    [
+                        "L2_1",
+                        "L3_2",
+                        "L5_2"
+                    ],
+                    [
+                        "L4_1_G",
+                        "H4_2_G",
+                        "H3_2_G"
+                    ],
+                    [
+                        "L2_2",
+                        "L1_3"
+                    ],
+                    [
+                        "L4_1",
+                        "L2_1",
+                        "L2_1",
+                        "L4_1"
+                    ]
+                ],
+                "symbolDrop": [
+                    0,
+                    0,
+                    0,
+                    0,
+                    0
+                ],
+                "scatterCount": 0,
+                "blustSymbols": [],
+                "willConvertToWildPositions": [],
+                "spinWin": 0,
+                "scatterPositions": []
+            }
+        ],
+        "validStake": {
+            "total": "0.2"
+        }
+    },
+    "id": "019ef4b8-56f7-70b8-985b-b7021e6d2cd4",
+    "promoSpinInfo": {
+        "_id": "6a3a88fb081d572e7c55225d",
+        "operatorGameId": "69c4dd3de370ce243760e0f3",
+        "gameAlias": "wildwest",
+        "betAmount": 0.2,
+        "playCount": 10,
+        "remainingPlayCount": 0,
+        "endTime": "2026-06-23T17:29:59.999Z",
+        "betType": "bet",
+        "multiplier": 1,
+        "totalWin": 18.2,
+        "id": "6a3a88fb081d572e7c55225d",
+        "currencyCode": "MYR",
+        "worthValue": 2,
+        "bbBetAmount": 0,
+        "winAmount": 18.2
+    }
+}

@@ -1,0 +1,57 @@
+{
+    "gamerules": {
+        "rtp": "97.00%.",
+        "lastdate": "14 June 2022",
+        "gamerules1": "Double Fortune: Mahjong là một trò chơi slot 2,000 cách, 5 cuộn, 4 hàng (với một hàng bổ sung cho mỗi cuộn 2, 3 và 4).",
+        "gamerules2": "Tất cả chiến thắng được trả từ cuộn ngoài cùng bên trái sang phải trên các cuộn liền kề.",
+
+        "wildsymbolText": "Biểu Tượng Wild",
+        "scattersymbolText": "Biểu Tượng Scatter",
+        "blackscattersymbolText": "Biểu Tượng Scatter Đen",
+
+        "additionalText1": "Trong mỗi lượt quay, bất kỳ tổ hợp nào từ 3 biểu tượng trở lên chạm ngang hoặc dọc sẽ tạo thành một tổ hợp chiến thắng.",
+        "additionalText2": "Tổ hợp chiến thắng và tiền thưởng được tính theo Bảng Trả Thưởng.",
+        "additionalText3": "Sau khi trả thưởng cho mỗi vòng, tất cả biểu tượng chiến thắng sẽ nổ tung, cho phép các biểu tượng phía trên rơi xuống để tạo vòng mới.",
+        "additionalText4": "Tổ hợp chiến thắng bổ sung sẽ được tính ở mỗi vòng cho đến khi không còn tổ hợp chiến thắng nào khác.",
+
+        "goldSymbolHeading": "Biểu Tượng Vàng",
+        "goldSymbolText1": "Trong bất kỳ lượt quay nào, một số biểu tượng (ngoại trừ biểu tượng WILD và Scatter) trên cuộn 2, 3 và/hoặc 4 có thể xuất hiện ở dạng vàng.",
+        "goldSymbolText2": "Ở mỗi vòng mới sau khi các biểu tượng mới rơi xuống, bất kỳ biểu tượng vàng nào tham gia vào một chiến thắng ở vòng trước sẽ được biến thành biểu tượng WILD.",
+
+        "blackScatterHeading": "BIỂU TƯỢNG SCATTER ĐEN",
+        "blackScatterText1": "Tổ hợp từ 3 biểu tượng Scatter hoặc Scatter Đen trở lên, có ít nhất 1 Scatter Đen, sẽ trả thưởng như sau:",
+        "blackScatterText2": "1 Scatter Đen trong tổ hợp 3 hoặc nhiều hơn biểu tượng Scatter bất kỳ sẽ trả 50x tổng cược.",
+        "blackScatterText3": "2 Scatter Đen trong tổ hợp 3 hoặc nhiều hơn biểu tượng Scatter bất kỳ sẽ trả 500x tổng cược.",
+        "blackScatterText4": "3 Scatter Đen trong tổ hợp 3 hoặc nhiều hơn biểu tượng Scatter bất kỳ sẽ trả 5,000x tổng cược.",
+        "blackScatterText5": "4 Scatter Đen trong tổ hợp 4 hoặc nhiều hơn biểu tượng Scatter bất kỳ sẽ trả 100,000x tổng cược.",
+
+        "multiplierHeading": "Hệ Số Nhân",
+        "multiplierText1": "Trong bất kỳ lượt quay nào, tất cả chiến thắng sẽ được nhân với hệ số nhân hiển thị phía trên các cuộn, bắt đầu với x1 ở vòng đầu tiên.",
+        "multiplierText2": "Bất kỳ chiến thắng nào ở vòng đầu tiên sẽ tăng hệ số nhân của vòng thứ hai lên x2.",
+        "multiplierText3": "Bất kỳ chiến thắng nào ở vòng thứ hai sẽ tăng hệ số nhân của vòng thứ ba lên x3.",
+        "multiplierText4": "Bất kỳ chiến thắng nào ở vòng thứ ba sẽ tăng hệ số nhân của vòng thứ tư (và các vòng tiếp theo) lên x5.",
+
+        "maxwin_heading": "THẮNG TỐI ĐA",
+        "maxWinRule": "THẮNG TỐI ĐA: Số tiền thắng tối đa bị giới hạn ở mức 100,000x cược trong cả trò chơi cơ bản và Vòng Quay Miễn Phí. Nếu tổng số tiền thắng của một vòng Quay Miễn Phí đạt 100,000x cược, vòng sẽ kết thúc ngay lập tức, phần thưởng được trao và tất cả các lượt Quay Miễn Phí còn lại sẽ bị hủy.",
+
+        "freespinHeading": "Tính Năng Quay Miễn Phí",
+        "freespinText1": "3 biểu tượng Scatter xuất hiện ở bất kỳ đâu sẽ kích hoạt Tính Năng Quay Miễn Phí với 10 Lượt Quay Miễn Phí. Mỗi biểu tượng Scatter bổ sung sẽ kích hoạt thêm 2 Lượt Quay Miễn Phí trong tính năng kích hoạt này. Trong các Lượt Quay Miễn Phí, nếu nhận được 3 biểu tượng Scatter trở lên, tính năng Quay Miễn Phí sẽ được kích hoạt lại.",
+        "freespinText2": "Trong tính năng Quay Miễn Phí, tất cả biểu tượng (ngoại trừ biểu tượng Wild và Scatter) trên cuộn 3 sẽ xuất hiện ở dạng vàng.",
+        "freespinText3": "Các hệ số nhân phía trên cuộn sẽ tăng lên lần lượt x2, x4, x6 và x10.",
+        "freespinText4": "Quay miễn phí có thể được kích hoạt lại với cùng điều kiện.",
+        "freespinText5": "Biểu tượng Scatter Đen sẽ không xuất hiện trong vòng Quay Miễn Phí.",
+        "freespinText6": "Các cuộn đặc biệt được sử dụng trong vòng này.",
+
+        "gameRuleInfo1": "Các cách cược thắng nếu các biểu tượng chiến thắng nối tiếp nhau từ cuộn ngoài cùng bên trái sang phải.",
+        "gameRuleInfo2": "Tổng số cách cược thắng cho mỗi biểu tượng được tính bằng cách nhân số biểu tượng chiến thắng liền kề trên mỗi cuộn từ cuộn ngoài cùng bên trái sang phải.",
+        "gameRuleInfo3": "Tiền thưởng của biểu tượng chiến thắng được nhân với số cách cược thắng.",
+        "exampleInfo:": "Tổng tiền thắng trong Ví Dụ này:",
+        "gameRuleInfo4": "Sau khi trả thưởng cho mỗi vòng, tất cả biểu tượng chiến thắng sẽ nổ tung, cho phép các biểu tượng phía trên rơi xuống cho vòng mới.",
+
+        "betAmountCalText": "Cược / 20 = Số Tiền Cược Khả Dĩ"
+    },
+    "headings": {
+        "gameName": "Double Fortune: Mahjong",
+        "winUpto": "THẮNG LÊN ĐẾN 100,000 X CƯỢC"
+    }
+}

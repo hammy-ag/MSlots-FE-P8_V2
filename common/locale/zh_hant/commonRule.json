@@ -1,0 +1,46 @@
+{
+  "commonRules": {
+    "symbolPayoutHeading": "符號支付值",
+    "aokHeading": "同類符號",
+    "freeSpinsHeading": "免費旋轉",
+    "paylineInfoHeading": "支付線與相關資訊",
+    "bonusGameHeading": "獎金遊戲選項",
+    "maxWinText": "最大贏分",
+    "bbMaxWinText": "購買獎勵最大贏分",
+    "anteBetHeading": "前置投注",
+    "tumbleFeatureText": "滾落功能",
+    "multipleFeatureText": "多重倍數功能",
+    "gamerules1": "5 個轉軸與 3 排的遊戲",
+    "gamerules2": "25 條支付線，從左至右支付。",
+    "wildReplacesExceptScatter": "「百搭」符號可取代其他所有符號，唯獨「免費旋轉」符號除外。",
+    "scatterAwardsBonus": "收集 3 個或以上的「免費旋轉」符號，即可啟動獎金選擇功能。",
+    "cashAwardOrFreeSpins": "玩家可選擇現金獎勵或一定次數的免費旋轉。",
+    "addFreespins": "在免費旋轉中再次收集 3 個或更多「免費旋轉」符號，將可額外增加旋轉次數。",
+    "leftToRight": "所有符號僅在選定的支付線上從左至右支付。免費旋轉期間的獲勝金額將計入總贏分。",
+    "multipliedWins": "若有多條支付線同時獲勝，所有贏分將以每線投注金額計算並相加至總贏分中。",
+    "multipliedWins1": "所有贏分將以每線投注金額進行乘算。",
+    "malfunction": "若遊戲發生故障，則所有當局遊戲與相關支付視為無效。",
+    "rtp_text": "本遊戲的理論回報率 (RTP) 為 ",
+    "min": "0.25",
+    "max": "250",
+    "tableHistory": "桌面",
+    "slotHistory": "老虎機",
+    "additionInfo": "附加資訊",
+    "additionData1": "若閒置達 24 小時，遊戲將自動重設。任何已收藏遊戲、未完成的免費遊戲或特色遊戲之進度與狀態將不予保留。",
+    "additionData2": "任何故障將導致所有支付與遊戲作廢。",
+    "additionData3": "若對遊戲結果有爭議，請參考遊戲歷史記錄所顯示之最終結果。"
+  },
+  "gameButtonsRule": {
+    "spaceAndEnter": "鍵盤上的「空白鍵」與「確認鍵」可用於開始或停止旋轉。",
+    "changeBetValue": "點擊「+」或「-」按鈕可調整投注金額。",
+    "settingMenu": "點擊「設定選單」，可進行音量調整與其他遊戲設定。",
+    "openGameRules": "點擊「資訊頁面」以查看賠付表與遊戲規則。"
+  },
+  "headings": {
+    "gameSpecification": "遊戲規格",
+    "howtoPlay": "玩法說明",
+    "minimumBet": "最低投注：",
+    "maximumBet": "最高投注：",
+    "volatilityText": "波動性"
+  }
+}

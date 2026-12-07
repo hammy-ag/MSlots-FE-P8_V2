@@ -1,0 +1,46 @@
+{
+    "commonRules": {
+        "symbolPayoutHeading": "MGA HALAGA NG BAYAD NG SIMBOLO",
+        "aokHeading": "LAHAT NG KLASI",
+        "freeSpinsHeading": "LIBRENG IKOT",
+        "paylineInfoHeading": "MGA PAYLINE AT IMPORMASYON NG PAYLINE",
+        "bonusGameHeading": "PAKETE NG BONUS NA LARO",
+        "maxWinText": "MAX NA PANALO",
+        "tumbleFeatureText": "TAMPOK NG PAGBAGSAK",
+        "multipleFeatureText": "MULTIPLIER SPOTS FEATURE",
+        "gamerules1": "5 reels 3 rows slot.",
+        "gamerules2": "25 paylines, nagbabayad mula kaliwa papuntang kanan",
+        "wildReplacesExceptScatter": "Ang Wild ay pumapalit sa lahat ng simbolo maliban sa Scatter.",
+        "scatterAwardsBonus": "3 o higit pang scatters ay nagbibigay ng bonus choice feature.",
+        "cashAwardOrFreeSpins": "Maaaring pumili ang gumagamit ng cash award o x na bilang ng libreng pag-ikot.",
+        "addFreespins": "3 o higit pang scatters sa loob ng libreng pag-ikot ay magdadagdag ng nabanggit na bilang ng libreng pag-ikot sa kabuuan.",
+        "leftToRight": "Lahat ng simbolo ay nagbabayad mula kaliwa papuntang kanan sa napiling paylines. Ang panalo sa free spin ay idinadagdag sa panalo sa payline.",
+        "multipliedWins": "Lahat ng panalo ay pinarami ng taya kada linya kapag nanalo sa maraming paylines, lahat ng panalo ay idinadagdag sa kabuuang panalo.",
+        "multipliedWins1": "Lahat ng panalo ay pinarami ng taya kada linya.",
+        "malfunction": "Ang malfunction ay nullifies lahat ng laro at bayad.",
+        "rtp_text": "Ang theoretical RTP ng larong ito ay",
+        "min": "0.25",
+        "max": "250",
+        "tableHistory": "TALAAN",
+        "slotHistory": "SLOT",
+        "additionInfo": "ADDITIONAL NA IMPORMASYON",
+        "additionData1": "Ang laro ay awtomatikong babalik sa paunang estado nito pagkatapos ng 24 na oras na walang aksyon. Ang progreso at estado ng anumang laro ng koleksyon, di natapos na libreng laro, at di natapos na tampok na laro, atbp ay hindi na itatago.",
+        "additionData2": "Ang malfunction ay nagkakansela ng lahat ng bayad at laro.",
+        "additionData3": "Sa kaganapan ng hindi pagkakaunawaan sa mga resulta ng laro, ang lahat ng resulta ng laro na ipinapakita sa pahina ng kasaysayan ng laro ay tiyak at pangwakas.",
+        "bbMaxWinText": "BILHIN ANG BONUS MAX WIN",
+        "anteBetHeading": "ANTE BET"
+    },
+    "gameButtonsRule": {
+        "spaceAndEnter": "Ang SPACE at ENTER na mga buton sa keyboard ay maaaring gamitin upang simulan at ihinto ang ikot.",
+        "changeBetValue": "I-CLICK ang + O - na mga buton upang baguhin ang halaga ng taya.",
+        "settingMenu": "I-click ang setting menu na naglalaman ng mga setting para sa volume at iba pang mga setting ng laro.",
+        "openGameRules": "Buksan ang pahina ng impormasyon upang tingnan ang pay table at mga patakaran ng laro."
+    },
+    "headings": {
+        "gameSpecification": "ESPESIPIKASYON NG LARO",
+        "howtoPlay": "PAANO MAGLARO:",
+        "minimumBet": "MINIMUM NA TAYA: ",
+        "maximumBet": "MAXIMUM NA TAYA: ",
+        "volatilityText": "Volatility"
+    }
+}

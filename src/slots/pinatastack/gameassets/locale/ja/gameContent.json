@@ -1,0 +1,33 @@
+{
+  "splashText1": "任意のスピン中に、リール 2、3、および/または4 にゴールドシンボルが出現することがあります。すべての勝利はリールの上に表示されているマルチプライヤーで倍増されます。",
+  "splashText2": "3 つのスキャッターシンボルがどこにでも出現する と、10 回のフリースピン付きのフリースピン機能が トリガーされます。追加のスキャッターシンボルごとに、フリースピントリガー機能中にさらに 2 回の フリースピンが追加されます。フリースピン中に 3 つ以上のスキャッターシンボルが出現すると、フリースピン機能が再トリガーされます。",
+  "splashText3": "フリースピン機能中、マルチプライヤーは x2、x4、 x6、x10 に増加します。リール 3 上のすべてのシンボ ル（ワイルドとスキャッターを除く）はゴールドで表示されます。",
+
+  "youwonText": "獲得しました",
+  "numberOfFS": "フリースピン",
+  "doubleMultext": "すべての倍率が 2 倍になります",
+  "valueText": "x2, x4, x6 & x10",
+
+  "messageText1": "ゴールドシンボルと共にワイルドシンボルを獲得",
+  "messageText2": "最大 2,000 通りの勝利！",
+  "messageText3": "フリースピン中にマルチプライヤーが2倍！",
+  "messageText4": "3 つ以上のスキャッターシンボルで 10 回以上のフリースピンがトリガー！",
+  "messageText6": "あと1つ",
+  "messageText7": "でフリースピン獲得！",
+
+  "wildSymbolText": "ワイルドシンボルはスキャッターおよびブラックスキャッターを除くすべてのシンボルの代わりとなります。",
+  "scatterSymbolText": "3 つ以上のスキ ャッターまたはブラックスキャッターでフリースピンがトリガーされます。",
+
+  "goldSymbolText1": "勝利時に",
+  "goldSymbolText2": "ワイルドに変化",
+  "blackScatterSymbolText1": "3 つ以上",
+  "blackScatterSymbolText2": "スキャッター",
+  "blackScatterSymbolText3": "含まれるもの：",
+  "blackScatterSymbolText4": "1 ブラック - 50X",
+  "blackScatterSymbolText5": "2 ブラック - 500X",
+  "blackScatterSymbolText6": "3 ブラック - 5,000X",
+  "blackScatterSymbolText7": "4 ブラック - 100,000X",
+
+  "winGameText": "勝利",
+  "TotalWinText": "合計勝利"
+}

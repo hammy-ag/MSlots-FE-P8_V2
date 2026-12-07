@@ -1,0 +1,57 @@
+{
+    "gamerules": {
+        "rtp": "97.00%.",
+        "lastdate": "14 Hunyo 2022",
+        "gamerules1": "Ang Double Fortune: Mahjong ay isang 2,000-ways, 5-reel, 4-row slot game (may karagdagang row para sa bawat reel 2, 3, at 4).",
+        "gamerules2": "Lahat ng panalo ay binabayaran mula sa pinakakaliwang reel papunta sa kanan sa magkatabing reels.",
+
+        "wildsymbolText": "Wild na Simbolo",
+        "scattersymbolText": "Scatter na Simbolo",
+        "blackscattersymbolText": "Itim na Scatter na Simbolo",
+
+        "additionalText1": "Sa bawat spin, anumang kombinasyon ng 3 o higit pang mga simbolo na magkadikit nang pahalang o patayo ay magreresulta sa panalong kombinasyon.",
+        "additionalText2": "Ang mga panalong kombinasyon at payout ay ayon sa Paytable.",
+        "additionalText3": "Pagkatapos ng payout sa bawat round, lahat ng panalong simbolo ay sasabog at ang mga simbolo sa itaas ay babagsak para sa bagong round.",
+        "additionalText4": "Ang karagdagang panalong kombinasyon ay bibilangin sa bawat round hanggang wala nang panalong kombinasyon na mabibilang.",
+
+        "goldSymbolHeading": "Gintong Simbolo",
+        "goldSymbolText1": "Sa bawat spin, ang ilang mga simbolo (maliban sa WILD na simbolo at Scatter na simbolo) sa reel 2, 3, at/o 4 ay maaaring lumitaw na ginto.",
+        "goldSymbolText2": "Sa bawat bagong round pagkatapos bumagsak ang mga bagong simbolo, anumang gintong simbolo na kasali sa panalo sa nakaraang round ay magiging WILD na simbolo.",
+
+        "blackScatterHeading": "ITIM NA SCATTER NA SIMBOLO",
+        "blackScatterText1": "Kombinasyon ng 3 o higit pang Scatter o Itim na Scatter na simbolo, na may kahit 1 Itim na Scatter, ay magbabayad ng sumusunod:",
+        "blackScatterText2": "1 Itim na Scatter sa kombinasyon ng 3 o higit pang Scatter na simbolo ng anumang uri ay magbabayad ng 50x ng kabuuang taya.",
+        "blackScatterText3": "2 Itim na Scatter sa kombinasyon ng 3 o higit pang Scatter na simbolo ng anumang uri ay magbabayad ng 500x ng kabuuang taya.",
+        "blackScatterText4": "3 Itim na Scatter sa kombinasyon ng 3 o higit pang Scatter na simbolo ng anumang uri ay magbabayad ng 5,000x ng kabuuang taya.",
+        "blackScatterText5": "4 Itim na Scatter sa kombinasyon ng 4 o higit pang Scatter na simbolo ng anumang uri ay magbabayad ng 100,000x ng kabuuang taya.",
+
+        "multiplierHeading": "Multiplier",
+        "multiplierText1": "Sa bawat spin, lahat ng panalo ay imumultiply sa multiplier na makikita sa itaas ng reels, nagsisimula sa x1 sa unang round.",
+        "multiplierText2": "Anumang panalo sa unang round ay magpapataas ng multiplier ng ikalawang round sa x2.",
+        "multiplierText3": "Anumang panalo sa ikalawang round ay magpapataas ng multiplier ng ikatlong round sa x3.",
+        "multiplierText4": "Anumang panalo sa ikatlong round ay magpapataas ng multiplier ng ikaapat (at susunod pa) na round sa x5.",
+
+        "maxwin_heading": "MAX NA PANALO",
+        "maxWinRule": "MAX NA PANALO: Ang maximum na halaga ng panalo ay limitado sa 100,000x taya sa parehong base game at Free Spins. Kung ang kabuuang panalo ng Free Spins round ay umabot sa 100,000x taya, agad na magtatapos ang round, ibibigay ang panalo at lahat ng natitirang Free Spins ay mawawala.",
+
+        "freespinHeading": "Tampok na Free Spins",
+        "freespinText1": "3 Scatter na simbolo na lumilitaw saanman ay magpapasimula ng Free Spin Feature na may 10 Free Spins. Bawat karagdagang Scatter na simbolo ay magbibigay ng 2 pang Free Spins sa Free Spin trigger feature. Sa Free Spins, kung makakuha ng 3 o higit pang Scatter na simbolo, muling magpapasimula ang Free Spin feature.",
+        "freespinText2": "Sa Free Spin feature, lahat ng simbolo (maliban sa Wild na simbolo at Scatter na simbolo) sa reel 3 ay lilitaw na ginto.",
+        "freespinText3": "Ang mga multiplier sa itaas ng reels ay tataas sa x2, x4, x6, at x10.",
+        "freespinText4": "Ang Free Spins ay maaaring muling makuha sa parehong kondisyon.",
+        "freespinText5": "Ang Itim na Scatter na simbolo ay hindi lumilitaw sa Free Spins round.",
+        "freespinText6": "Espesyal na reels ang ginagamit sa round na ito.",
+
+        "gameRuleInfo1": "Ang bet ways ay panalo kung ang mga panalong simbolo ay magkakasunod mula sa pinakakaliwang reel papunta sa kanan.",
+        "gameRuleInfo2": "Ang kabuuang bilang ng panalong bet ways para sa bawat simbolo ay kinukuwenta sa pamamagitan ng pag-multiply ng bilang ng magkatabing panalong simbolo sa bawat reel mula sa pinakakaliwang reel papunta sa kanan.",
+        "gameRuleInfo3": "Ang payout ng panalong simbolo ay imumultiply sa bilang ng panalong bet ways.",
+        "exampleInfo:": "Kabuuang panalo sa Halimbawa na ito:",
+        "gameRuleInfo4": "Pagkatapos ng payout sa bawat round, lahat ng panalong simbolo ay sasabog at ang mga simbolo sa itaas ay babagsak para sa bagong round.",
+
+        "betAmountCalText": "Taya / 20 = Posibleng Halaga ng Taya"
+    },
+    "headings": {
+        "gameName": "Double Fortune: Mahjong",
+        "winUpto": "Manalo ng hanggang 100,000 beses ng iyong taya!"
+    }
+}

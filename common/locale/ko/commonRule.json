@@ -1,0 +1,46 @@
+{
+    "commonRules": {
+        "symbolPayoutHeading": "심볼 지급 값",
+        "aokHeading": "같은 종류 모두",
+        "freeSpinsHeading": "프리 스핀",
+        "paylineInfoHeading": "페이라인 & 페이라인 정보",
+        "bonusGameHeading": "보너스 게임 패키지",
+        "maxWinText": "최대 승리",
+        "tumbleFeatureText": "텀블 기능",
+        "bbMaxWinText": "보너스 최대 승리 구매",
+        "anteBetHeading": "안테 베팅",
+        "multipleFeatureText": "배수기 위치 기능",
+        "gamerules1": "5개의 릴과 3개의 행으로 구성된 슬롯.",
+        "gamerules2": "25개의 페이라인, 왼쪽에서 오른쪽으로 지급",
+        "wildReplacesExceptScatter": "와일드는 스캐터를 제외한 모든 심볼을 대체합니다.",
+        "scatterAwardsBonus": "스캐터 3개 이상이 보너스 선택 기능을 제공합니다.",
+        "cashAwardOrFreeSpins": "사용자는 현금 보상 또는 x개의 프리 스핀 중에서 선택할 수 있습니다.",
+        "addFreespins": "프리 스핀 내에서 3개 이상의 스캐터는 위의 수만큼 프리 스핀을 추가합니다.",
+        "leftToRight": "모든 심볼은 선택된 페이라인에서 왼쪽에서 오른쪽으로 지급됩니다. 프리 스핀 승리는 페이라인 승리에 추가됩니다.",
+        "multipliedWins": "여러 페이라인에서 승리 시 모든 승리는 라인당 배팅 금액에 의해 배수되고, 모든 승리는 총 승리에 추가됩니다.",
+        "multipliedWins1": "모든 승리는 라인당 배팅 금액에 의해 배수됩니다.",
+        "malfunction": "기계 오류는 모든 플레이와 지급을 무효화합니다.",
+        "rtp_text": "이 게임의 이론적인 RTP는",
+        "min": "0.25",
+        "max": "250",
+        "tableHistory": "테이블",
+        "slotHistory": "슬롯",
+        "additionInfo": "추가 정보",
+        "additionData1": "게임은 24시간 동안 활동이 없으면 자동으로 초기 상태로 돌아갑니다. 진행 중인 컬렉션 게임, 미완료된 프리 게임 및 미완료된 기능 게임 등의 상태는 보존되지 않습니다.",
+        "additionData2": "기계 오류는 모든 지급과 플레이를 무효화합니다.",
+        "additionData3": "게임 결과에 대한 분쟁이 발생한 경우, 게임 히스토리 페이지에 표시된 모든 게임 결과는 최종적이고 절대적입니다."
+    },
+    "gameButtonsRule": {
+        "spaceAndEnter": "키보드의 SPACE와 ENTER 버튼을 사용하여 스핀을 시작하고 멈출 수 있습니다.",
+        "changeBetValue": "+ 또는 - 버튼을 클릭하여 배팅 값을 변경합니다.",
+        "settingMenu": "볼륨 및 기타 게임 설정을 포함하는 설정 메뉴를 클릭하세요.",
+        "openGameRules": "정보 페이지를 열어 페이테이블과 게임 규칙을 확인하세요."
+    },
+    "headings": {
+        "gameSpecification": "게임 사양",
+        "howtoPlay": "게임 방법:",
+        "minimumBet": "최소 배팅: ",
+        "maximumBet": "최대 배팅: ",
+        "volatilityText": "변동성"
+    }
+}

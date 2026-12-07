@@ -1,0 +1,34 @@
+{
+  "splashText1": "TRONG BẤT KỲ LƯỢT QUAY NÀO, BIỂU TƯỢNG VÀNG CÓ THỂ XUẤT HIỆN TRÊN CUỘN 2, 3 VÀ/HOẶC 4. TẤT CẢ CHIẾN THẮNG SẼ ĐƯỢC NHÂN LÊN THEO HỆ SỐ NHÂN HIỂN THỊ PHÍA TRÊN CUỘN.",
+  "splashText2": "3 BIỂU TƯỢNG SCATTER XUẤT HIỆN Ở BẤT KỲ ĐÂU SẼ KÍCH HOẠT TÍNH NĂNG QUAY MIỄN PHÍ VỚI 10 LƯỢT QUAY MIỄN PHÍ. MỖI BIỂU TƯỢNG SCATTER BỔ SUNG SẼ KÍCH HOẠT THÊM 2 LƯỢT QUAY MIỄN PHÍ TRONG TÍNH NĂNG KÍCH HOẠT QUAY MIỄN PHÍ. TRONG CÁC LƯỢT QUAY MIỄN PHÍ, NẾU CHÚNG TA NHẬN ĐƯỢC 3 HOẶC NHIỀU HƠN BIỂU TƯỢNG SCATTER, TÍNH NĂNG QUAY MIỄN PHÍ SẼ ĐƯỢC KÍCH HOẠT LẠI.",
+  "splashText3": "TRONG TÍNH NĂNG QUAY MIỄN PHÍ, HỆ SỐ NHÂN TĂNG LÊN x2, x4, x6 VÀ x10. TẤT CẢ BIỂU TƯỢNG (TRỪ WILD VÀ SCATTER) TRÊN CUỘN 3 SẼ XUẤT HIỆN DƯỚI DẠNG VÀNG.",
+
+  "youwonText": "Bạn đã nhận được",
+  "numberOfFS": "lượt quay miễn phí",
+  "doubleMultext": "tất cả hệ số nhân được nhân đôi",
+  "valueText": "x2, x4, x6 & x10",
+
+  "messageText1": "NHẬN BIỂU TƯỢNG WILD VỚI BIỂU TƯỢNG VÀNG",
+  "messageText2": "CHIẾN THẮNG LÊN ĐẾN 2,000 CÁCH!",
+  "messageText3": "HỆ SỐ NHÂN ĐƯỢC NHÂN ĐÔI TRONG QUAY MIỄN PHÍ!",
+  "messageText4": "3 HOẶC NHIỀU HƠN BIỂU TƯỢNG SCATTER KÍCH HOẠT 10 HOẶC NHIỀU HƠN LƯỢT QUAY MIỄN PHÍ!",
+  "messageText6": "THÊM 1",
+  "messageText7": "ĐỂ THẮNG QUAY MIỄN PHÍ!",
+
+  "wildSymbolText": "THAY THẾ CHO TẤT CẢ BIỂU TƯỢNG NGOẠI TRỪ SCATTER VÀ SCATTER ĐEN.",
+  "scatterSymbolText": "3 HOẶC NHIỀU HƠN SCATTER HOẶC SCATTER ĐEN KÍCH HOẠT QUAY MIỄN PHÍ.",
+
+  "goldSymbolText1": "CHUYỂN THÀNH",
+  "goldSymbolText2": "WILD KHI THẮNG",
+
+  "blackScatterSymbolText1": "3 HOẶC NHIỀU HƠN",
+  "blackScatterSymbolText2": "SCATTER",
+  "blackScatterSymbolText3": "BAO GỒM:",
+  "blackScatterSymbolText4": "1 ĐEN - 50X",
+  "blackScatterSymbolText5": "2 ĐEN - 500X",
+  "blackScatterSymbolText6": "3 ĐEN - 5,000X",
+  "blackScatterSymbolText7": "4 ĐEN - 100,000X",
+
+  "winGameText": "THẮNG",
+  "TotalWinText": "TỔNG THẮNG"
+}

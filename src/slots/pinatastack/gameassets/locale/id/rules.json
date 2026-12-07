@@ -1,0 +1,57 @@
+{
+    "gamerules": {
+        "rtp": "97,00%.",
+        "lastdate": "14 Juni 2022",
+        "gamerules1": "Double Fortune: Mahjong adalah permainan slot 5-gulungan, 4-baris dengan 2.000 cara menang (dengan baris tambahan di gulungan 2, 3, dan 4).",
+        "gamerules2": "Semua kemenangan dibayar dari gulungan paling kiri ke kanan pada gulungan yang berdekatan.",
+
+        "wildsymbolText": "Simbol Wild",
+        "scattersymbolText": "Simbol Scatter",
+        "blackscattersymbolText": "Simbol Black Scatter",
+
+        "additionalText1": "Pada setiap putaran, kombinasi 3 simbol atau lebih yang bersentuhan secara horizontal atau vertikal akan menghasilkan kombinasi kemenangan.",
+        "additionalText2": "Kombinasi kemenangan dan pembayaran dilakukan sesuai dengan Tabel Pembayaran.",
+        "additionalText3": "Setelah pembayaran setiap putaran dilakukan, semua simbol kemenangan akan meledak sehingga simbol di atasnya akan jatuh untuk putaran baru.",
+        "additionalText4": "Kombinasi kemenangan tambahan akan dihitung di setiap putaran hingga tidak ada lagi kombinasi kemenangan yang dapat dihitung.",
+
+        "goldSymbolHeading": "Simbol Emas",
+        "goldSymbolText1": "Selama putaran apa pun, beberapa simbol (kecuali simbol WILD dan simbol Scatter) di gulungan 2, 3, dan/atau 4 dapat muncul dalam warna emas.",
+        "goldSymbolText2": "Pada setiap putaran baru setelah simbol baru jatuh, simbol emas yang terlibat dalam kemenangan di putaran sebelumnya akan berubah menjadi simbol WILD.",
+
+        "blackScatterHeading": "SIMBOL BLACK SCATTER",
+        "blackScatterText1": "Kombinasi 3 atau lebih simbol Scatter atau Black Scatter, dengan minimal 1 Black Scatter, membayar sebagai berikut:",
+        "blackScatterText2": "1 Black Scatter dalam kombinasi 3 atau lebih simbol Scatter jenis apa pun membayar 50x total taruhan.",
+        "blackScatterText3": "2 Black Scatter dalam kombinasi 3 atau lebih simbol Scatter jenis apa pun membayar 500x total taruhan.",
+        "blackScatterText4": "3 Black Scatter dalam kombinasi 3 atau lebih simbol Scatter jenis apa pun membayar 5.000x total taruhan.",
+        "blackScatterText5": "4 Black Scatter dalam kombinasi 4 atau lebih simbol Scatter jenis apa pun membayar 100.000x total taruhan.",
+
+        "multiplierHeading": "Pengganda",
+        "multiplierText1": "Selama putaran apa pun, semua kemenangan akan dikalikan dengan pengganda yang ditampilkan di atas gulungan, dimulai dengan x1 di putaran pertama.",
+        "multiplierText2": "Kemenangan di putaran pertama akan meningkatkan pengganda putaran kedua menjadi x2.",
+        "multiplierText3": "Kemenangan di putaran kedua akan meningkatkan pengganda putaran ketiga menjadi x3.",
+        "multiplierText4": "Kemenangan di putaran ketiga akan meningkatkan pengganda putaran keempat (dan seterusnya) menjadi x5.",
+
+        "maxwin_heading": "MAX WIN",
+        "maxWinRule": "MAX WIN: Jumlah kemenangan maksimum dibatasi hingga 100.000x taruhan di permainan dasar dan Free Spins. Jika total kemenangan pada putaran Free Spins mencapai 100.000x taruhan, putaran segera berakhir, kemenangan diberikan dan semua Free Spins yang tersisa hangus.",
+
+        "freespinHeading": "Fitur Free Spins",
+        "freespinText1": "3 simbol Scatter yang muncul di mana saja akan memicu Fitur Free Spin dengan 10 Free Spins. Setiap simbol Scatter tambahan akan memicu 2 Free Spins lagi selama fitur pemicu Free Spin. Selama Free Spins, jika mendapatkan 3 atau lebih simbol Scatter, fitur Free Spin akan dipicu ulang.",
+        "freespinText2": "Selama fitur Free Spin, semua simbol (kecuali simbol Wild dan simbol Scatter) di gulungan 3 akan muncul dalam warna emas.",
+        "freespinText3": "Pengganda di atas gulungan akan meningkat menjadi x2, x4, x6, dan x10 secara berturut-turut.",
+        "freespinText4": "Free Spins dapat dipicu ulang dengan kondisi yang sama.",
+        "freespinText5": "Simbol Black Scatter tidak muncul selama putaran Free Spins.",
+        "freespinText6": "Gulungan khusus digunakan selama putaran ini.",
+
+        "gameRuleInfo1": "Cara menang taruhan jika simbol kemenangan berurutan dari gulungan paling kiri ke kanan.",
+        "gameRuleInfo2": "Jumlah total cara menang taruhan untuk setiap simbol dihitung dengan mengalikan jumlah simbol kemenangan yang berdekatan pada setiap simbol dari gulungan paling kiri ke kanan.",
+        "gameRuleInfo3": "Pembayaran simbol kemenangan dikalikan dengan jumlah cara menang taruhan.",
+        "exampleInfo:": "Total kemenangan pada Contoh ini:",
+        "gameRuleInfo4": "Setelah pembayaran setiap putaran dilakukan, semua simbol kemenangan akan meledak sehingga simbol di atasnya akan jatuh untuk putaran baru.",
+
+        "betAmountCalText": "Taruhan / 20 = Jumlah Taruhan yang Mungkin"
+    },
+    "headings": {
+        "gameName": "Double Fortune: Mahjong",
+        "winUpto": "Menangkan hingga 100.000 kali lipat dari taruhan Anda!"
+    }
+}
